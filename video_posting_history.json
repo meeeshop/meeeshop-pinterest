@@ -929,10 +929,20 @@
       "board": "Shirts & Tops",
       "product_url": "https://us.meeeshop.com/products/hyfve-rolled-sleeve-button-up-top",
       "posted_at": "2026-11-28T08:46:11.273974+00:00"
+    },
+    {
+      "product_id": "8740253597867",
+      "product_handle": "hyfve-boned-tie-back-dress",
+      "product_title": "Hyfve Boned Tie-back Dress",
+      "category": "dresses",
+      "pin_id": "https://www.pinterest.com/pin/962222276666394125/",
+      "board": "Dresses",
+      "product_url": "https://us.meeeshop.com/products/hyfve-boned-tie-back-dress",
+      "posted_at": "2026-11-28T20:43:51.673687+00:00"
     }
   ],
   "category_last_used": {
-    "dresses": "2026-11-26T22:04:08.135237+00:00",
+    "dresses": "2026-11-28T20:43:51.673672+00:00",
     "bottoms": "2026-11-27T21:47:51.898562+00:00",
     "general": "2026-11-27T09:33:01.942332+00:00",
     "tops": "2026-11-28T08:46:11.273959+00:00"
