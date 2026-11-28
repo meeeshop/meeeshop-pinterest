@@ -14483,6 +14483,50 @@
       "template": 5,
       "pin_url": "https://www.pinterest.com/pin/962222276666368015/",
       "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8985003032747,
+      "title": "Amalia Solid Croc Crossbody Bag - Perfect for Thanksgiving & Holiday Chic \u2014 MeeeShop",
+      "board": "Western Boho Chic USA",
+      "timestamp": "2026-11-28T22:57:30.154864",
+      "type": "carousel",
+      "style": "clean",
+      "template": 6,
+      "pin_url": "https://www.pinterest.com/pin/962222276666397726/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9154444165291,
+      "title": "Solid Buttoned Bishop Long Sleeve Crew Neck Sweater | MeeeShop US Boutique",
+      "board": "Date Night Outfits USA",
+      "timestamp": "2026-11-28T22:59:37.068472",
+      "type": "video",
+      "style": "collage",
+      "template": 0,
+      "pin_url": "https://www.pinterest.com/pin/962222276666397757/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8818151784619,
+      "title": "Emory Park Liliosa Blouse | MeeeShop US Boutique",
+      "board": "Creative Assets",
+      "timestamp": "2026-11-28T23:02:13.389815",
+      "type": "carousel",
+      "style": "collage",
+      "template": 1,
+      "pin_url": "https://www.pinterest.com/pin/962222276666397793/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8970891690155,
+      "title": "Emory Park Eliana Top | MeeeShop US Boutique",
+      "board": "Ad-only Pins",
+      "timestamp": "2026-11-28T23:04:59.710543",
+      "type": "video",
+      "style": "collage",
+      "template": 2,
+      "pin_url": "https://www.pinterest.com/pin/962222276666397833/",
+      "source": "stealth_playwright"
     }
   ],
   "board_last_used": {
@@ -14598,11 +14642,15 @@
     "Zenana Womens...": "2026-11-25T11:07:18.641227",
     "Moody Blues & Vintage Pinks": "2026-10-28T17:48:20.073059",
     "Umgee USA": "2026-10-10T16:46:42.000590",
-    "Edgy Fashion": "2026-10-13T09:13:02.770988"
+    "Edgy Fashion": "2026-10-13T09:13:02.770988",
+    "Western Boho Chic USA": "2026-11-28T22:57:30.154864",
+    "Date Night Outfits USA": "2026-11-28T22:59:37.068472",
+    "Creative Assets": "2026-11-28T23:02:13.389815",
+    "Ad-only Pins": "2026-11-28T23:04:59.710543"
   },
-  "daily_count": 4,
-  "last_post_time": "2026-11-28T00:46:53.925577",
+  "daily_count": 8,
+  "last_post_time": "2026-11-28T23:04:59.710543",
   "board_rotation_cursor": 0,
-  "last_image_style": "hero",
-  "last_template_index": 5
+  "last_image_style": "collage",
+  "last_template_index": 2
 }
