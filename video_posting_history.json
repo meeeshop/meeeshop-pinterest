@@ -949,12 +949,22 @@
       "board": "Jeans",
       "product_url": "https://us.meeeshop.com/products/judy-blue-full-size-wide-leg-capris-jeans-plus-size",
       "posted_at": "2026-11-29T08:25:44.791234+00:00"
+    },
+    {
+      "product_id": "8740283089067",
+      "product_handle": "risen-full-size-mid-rise-crop-wide-wide-cuffed-jeans-plus-size",
+      "product_title": "Risen Full Size Mid Rise Crop Wide Wide Cuffed Jeans plus Size",
+      "category": "tops",
+      "pin_id": "https://www.pinterest.com/pin/962222276666426137/",
+      "board": "Jeans",
+      "product_url": "https://us.meeeshop.com/products/risen-full-size-mid-rise-crop-wide-wide-cuffed-jeans-plus-size",
+      "posted_at": "2026-11-29T21:05:52.646586+00:00"
     }
   ],
   "category_last_used": {
     "dresses": "2026-11-28T20:43:51.673672+00:00",
     "bottoms": "2026-11-29T08:25:44.791219+00:00",
     "general": "2026-11-27T09:33:01.942332+00:00",
-    "tops": "2026-11-28T08:46:11.273959+00:00"
+    "tops": "2026-11-29T21:05:52.646568+00:00"
   }
 }
