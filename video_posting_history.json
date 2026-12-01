@@ -969,11 +969,21 @@
       "board": "Dresses",
       "product_url": "https://us.meeeshop.com/products/shelby-palmer-floral-ruffled-sleeve-dress",
       "posted_at": "2026-11-30T09:35:45.471359+00:00"
+    },
+    {
+      "product_id": "8744042725547",
+      "product_handle": "risen-full-size-high-rise-wide-leg-patch-detailed-jeans-plus-size",
+      "product_title": "Risen Full Size High Rise Wide Leg Patch Detailed Jeans plus Size",
+      "category": "bottoms",
+      "pin_id": "https://www.pinterest.com/pin/962222276666464387/",
+      "board": "Jeans",
+      "product_url": "https://us.meeeshop.com/products/risen-full-size-high-rise-wide-leg-patch-detailed-jeans-plus-size",
+      "posted_at": "2026-12-01T03:26:51.465480+00:00"
     }
   ],
   "category_last_used": {
     "dresses": "2026-11-30T09:35:45.471343+00:00",
-    "bottoms": "2026-11-29T08:25:44.791219+00:00",
+    "bottoms": "2026-12-01T03:26:51.465460+00:00",
     "general": "2026-11-27T09:33:01.942332+00:00",
     "tops": "2026-11-29T21:05:52.646568+00:00"
   }
