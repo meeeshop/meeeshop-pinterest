@@ -11596,7 +11596,583 @@
       ],
       "tagged_at": "2026-11-01T03:58:35.094933+00:00",
       "verified_at": "2026-11-01T03:58:35.094944+00:00"
+    },
+    "962222276617209077": {
+      "pin_id": "962222276617209077",
+      "pin_title": "MeeeShop: Shop Dresses, Jeans, Clothes, Shoes, & Accessories For Women",
+      "original_link": "https://us.meeeshop.com/products/v-neck-ruffle-sleeve-tee-shirt",
+      "tagged_products": [
+        {
+          "id": "8825276137643",
+          "variant_id": "47233226866859",
+          "handle": "argyle-print-button-front-jersey-top",
+          "title": "Argyle Print Button Front Jersey Top",
+          "price": 54.99,
+          "url": "https://us.meeeshop.com/products/argyle-print-button-front-jersey-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/argyle-print-button-front-jersey-top-1.jpg?v=1787716026"
+        },
+        {
+          "id": "8931951116459",
+          "variant_id": "47618249851051",
+          "handle": "2x1-rib-solid-round-neck-tank-top-made-in-usa",
+          "title": "2x1 Rib Solid Round Neck Tank Top Made in USA",
+          "price": 89.99,
+          "url": "https://us.meeeshop.com/products/2x1-rib-solid-round-neck-tank-top-made-in-usa?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/2x1-rib-solid-round-neck-tank-top-made-in-usa-1.png?v=1787717890"
+        },
+        {
+          "id": "8897484619947",
+          "variant_id": "47515499692203",
+          "handle": "bibi-flower-printed-short-dolman-blouse-top",
+          "title": "Bibi Flower Printed Short Dolman Blouse Top",
+          "price": 69.99,
+          "url": "https://us.meeeshop.com/products/bibi-flower-printed-short-dolman-blouse-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/bibi-flower-printed-short-dolman-blouse-top-1.webp?v=1787717402"
+        },
+        {
+          "id": "8931951018155",
+          "variant_id": "47618248376491",
+          "handle": "2x1-rib-stripe-tank-top-made-in-usa",
+          "title": "2x1 Rib Stripe Tank Top Made in USA",
+          "price": 89.99,
+          "url": "https://us.meeeshop.com/products/2x1-rib-stripe-tank-top-made-in-usa?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/2x1-rib-stripe-tank-top-made-in-usa-1.png?v=1787717884"
+        },
+        {
+          "id": "8841417719979",
+          "variant_id": "47283204817067",
+          "handle": "casual-summer-strap-shorts",
+          "title": "Casual Summer Strap Shorts",
+          "price": 139.99,
+          "url": "https://us.meeeshop.com/products/casual-summer-strap-shorts?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/casual-summer-strap-shorts-1.jpg?v=1787675176"
+        },
+        {
+          "id": "9041685348523",
+          "variant_id": "47971860054187",
+          "handle": "but-first-rodeo-crop-top",
+          "title": "\"but First, Rodeo\" Crop Top",
+          "price": 104.99,
+          "url": "https://us.meeeshop.com/products/but-first-rodeo-crop-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/but-first-rodeo-crop-top-in-xs-but-first-coffee-to-071595.jpg?v=1790688976"
+        },
+        {
+          "id": "8869173002411",
+          "variant_id": "47351157031083",
+          "handle": "air-scuba-round-neck-long-sleeve-sweatshirt",
+          "title": "Air Scuba Round Neck Long Sleeve Sweatshirt",
+          "price": 74.99,
+          "url": "https://us.meeeshop.com/products/air-scuba-round-neck-long-sleeve-sweatshirt?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/air-scuba-round-neck-long-sleeve-sweatshirt-1.jpg?v=1787716655"
+        },
+        {
+          "id": "8782689927339",
+          "variant_id": "47103633064107",
+          "handle": "buki-sleeveless-turtleneck-shirt",
+          "title": "Buki Sleeveless Turtleneck Shirt",
+          "price": 169.99,
+          "url": "https://us.meeeshop.com/products/buki-sleeveless-turtleneck-shirt?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/buki-sleeveless-turtleneck-shirt-1.webp?v=1787675836"
+        },
+        {
+          "id": "8869160681643",
+          "variant_id": "47351137042603",
+          "handle": "button-detailed-front-knit-with-contrast-sleeves-top",
+          "title": "Button Detailed Front Knit with Contrast Sleeves Top",
+          "price": 84.99,
+          "url": "https://us.meeeshop.com/products/button-detailed-front-knit-with-contrast-sleeves-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/button-detailed-front-knit-with-contrast-sleeves-top-1.jpg?v=1787716630"
+        },
+        {
+          "id": "8931951083691",
+          "variant_id": "47618250014891",
+          "handle": "built-in-shorts-golf-skirt-made-in-usa",
+          "title": "Built-in Shorts Golf Skirt Made in USA",
+          "price": 89.99,
+          "url": "https://us.meeeshop.com/products/built-in-shorts-golf-skirt-made-in-usa?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/built-in-shorts-golf-skirt-made-in-usa-1.png?v=1787717898"
+        },
+        {
+          "id": "8888475320491",
+          "variant_id": "47454308073643",
+          "handle": "bibi-christmas-plaid-exaggerated-shoulder-sleeves-top",
+          "title": "Bibi Christmas Plaid Exaggerated Shoulder Sleeves Top",
+          "price": 79.99,
+          "url": "https://us.meeeshop.com/products/bibi-christmas-plaid-exaggerated-shoulder-sleeves-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/bibi-christmas-plaid-exaggerated-shoulder-sleeves-top-1.webp?v=1787717032"
+        },
+        {
+          "id": "8825274957995",
+          "variant_id": "47233217331371",
+          "handle": "bubble-sleeve-knit-jersey-top",
+          "title": "Bubble Sleeve Knit Jersey Top",
+          "price": 54.99,
+          "url": "https://us.meeeshop.com/products/bubble-sleeve-knit-jersey-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/bubble-sleeve-knit-jersey-top-1.jpg?v=1787715968"
+        },
+        {
+          "id": "8883470565547",
+          "variant_id": "47424526155947",
+          "handle": "buki-boss-babe-tech-tee-blue",
+          "title": "Buki Boss (babe) Tech Tee - Blue",
+          "price": 139.99,
+          "url": "https://us.meeeshop.com/products/buki-boss-babe-tech-tee-blue?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/buki-boss-babe-tech-tee-blue-1.webp?v=1787716952"
+        },
+        {
+          "id": "9041683579051",
+          "variant_id": "47971848454315",
+          "handle": "arden-tee",
+          "title": "Arden Tee",
+          "price": 109.99,
+          "url": "https://us.meeeshop.com/products/arden-tee?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/arden-tee-in-xs-arden-teen-wolf-top-406187.png?v=1791113644"
+        },
+        {
+          "id": "9041684267179",
+          "variant_id": "47971854516395",
+          "handle": "budweiser-raglan",
+          "title": "Budweiser Raglan",
+          "price": 124.99,
+          "url": "https://us.meeeshop.com/products/budweiser-raglan?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/budweiser-raglan-in-xs-budweiser-raglan-shirt-top-960939.jpg?v=1790688602"
+        }
+      ],
+      "tagged_at": "2026-11-03T03:48:05.586708+00:00",
+      "verified_at": "2026-11-03T03:48:05.586719+00:00"
+    },
+    "962222276620190493": {
+      "pin_id": "962222276620190493",
+      "pin_title": "MeeeShop: Shop Dresses, Jeans, Clothes, Shoes, & Accessories For Women",
+      "original_link": "https://us.meeeshop.com/products/ninexis-for-the-weekend-loose-fit-cami-3",
+      "tagged_products": [
+        {
+          "id": "8744046985387",
+          "variant_id": "46492118089899",
+          "handle": "btr-active-seamless-baselayer-top",
+          "title": "Btr Active Seamless Baselayer Top",
+          "price": 109.99,
+          "url": "https://us.meeeshop.com/products/btr-active-seamless-baselayer-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/btr-active-seamless-baselayer-top-1.jpg?v=1787715690"
+        },
+        {
+          "id": "8930419966123",
+          "variant_id": "47612260712619",
+          "handle": "annie-wear-striped-bow-round-neck-knit-top",
+          "title": "Annie Wear Striped Bow Round Neck Knit Top",
+          "price": 119.99,
+          "url": "https://us.meeeshop.com/products/annie-wear-striped-bow-round-neck-knit-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/annie-wear-striped-bow-round-neck-knit-top-1.webp?v=1787717842"
+        },
+        {
+          "id": "8930416820395",
+          "variant_id": "47612242493611",
+          "handle": "and-the-why-full-size-double-layered-plaid-contrast-sweatshirt",
+          "title": "And the Why Full Size Double Layered Plaid Contrast Sweatshirt",
+          "price": 134.99,
+          "url": "https://us.meeeshop.com/products/and-the-why-full-size-double-layered-plaid-contrast-sweatshirt?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/and-the-why-full-size-double-layered-plaid-contrast-sweatshirt-1.webp?v=1787717807"
+        },
+        {
+          "id": "9153155727531",
+          "variant_id": "48502682484907",
+          "handle": "bloom-party-strapless-maxi-dress",
+          "title": "Bloom Party Strapless Maxi Dress",
+          "price": 69.99,
+          "url": "https://us.meeeshop.com/products/bloom-party-strapless-maxi-dress?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/bloom-party-strapless-maxi-dress-in-s-flower-party-954283.jpg?v=1793636320"
+        },
+        {
+          "id": "8782689796267",
+          "variant_id": "47103632081067",
+          "handle": "buki-cinqo-single-shot-shirt-white",
+          "title": "Buki Cinqo 'single Shot' Shirt - White",
+          "price": 159.99,
+          "url": "https://us.meeeshop.com/products/buki-cinqo-single-shot-shirt-white?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/buki-cinqo-single-shot-shirt-white-1.png?v=1787675829"
+        },
+        {
+          "id": "8883470368939",
+          "variant_id": "47424525664427",
+          "handle": "buki-bon-voyage-travel-tee-blush-pink",
+          "title": "Buki Bon Voyage Travel Tee - Blush Pink",
+          "price": 119.99,
+          "url": "https://us.meeeshop.com/products/buki-bon-voyage-travel-tee-blush-pink?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/buki-bon-voyage-travel-tee-blush-pink-1.webp?v=1787716948"
+        },
+        {
+          "id": "8782689992875",
+          "variant_id": "47103632900267",
+          "handle": "buki-resort-vee-long-sleeve-popover-shirt-navy",
+          "title": "Buki Resort Vee Long Sleeve Popover Shirt - Navy",
+          "price": 189.99,
+          "url": "https://us.meeeshop.com/products/buki-resort-vee-long-sleeve-popover-shirt-navy?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/Resort_Vee_Navy.png?v=1790632914"
+        },
+        {
+          "id": "8782689730731",
+          "variant_id": "47103631917227",
+          "handle": "buki-resort-vee-long-sleeve-popover-shirt-black",
+          "title": "Buki Resort Vee Long Sleeve Popover Shirt - Black",
+          "price": 189.99,
+          "url": "https://us.meeeshop.com/products/buki-resort-vee-long-sleeve-popover-shirt-black?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/Sesort_Vee_Black_Studio.png?v=1790632678"
+        },
+        {
+          "id": "8883470401707",
+          "variant_id": "47424525828267",
+          "handle": "buki-barcelona-shirt-navy",
+          "title": "Buki Barcelona Shirt - Navy",
+          "price": 179.99,
+          "url": "https://us.meeeshop.com/products/buki-barcelona-shirt-navy?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/Barcelona_Navy.png?v=1790631812"
+        },
+        {
+          "id": "9095815954603",
+          "variant_id": "48214590193835",
+          "handle": "cape-cod-top-chocolate-red-yarn-dyed-plaid",
+          "title": "Cape Cod Top Chocolate Red Yarn-dyed Plaid",
+          "price": 174.99,
+          "url": "https://us.meeeshop.com/products/cape-cod-top-chocolate-red-yarn-dyed-plaid?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/cape-cod-top-chocolate-red-yarn-dyed-plaid-in-xs-c-244395.jpg?v=1791615903"
+        },
+        {
+          "id": "8782689763499",
+          "variant_id": "47103631589547",
+          "handle": "buki-cinqo-single-shot-shirt-black",
+          "title": "Buki Cinqo 'single Shot' Shirt - Black",
+          "price": 159.99,
+          "url": "https://us.meeeshop.com/products/buki-cinqo-single-shot-shirt-black?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/buki-cinqo-single-shot-shirt-black-1.webp?v=1787675827"
+        },
+        {
+          "id": "9041683120299",
+          "variant_id": "47971846226091",
+          "handle": "black-sabbath-baby-tee",
+          "title": "Black Sabbath Baby Tee",
+          "price": 109.99,
+          "url": "https://us.meeeshop.com/products/black-sabbath-baby-tee?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/black-sabbath-baby-tee-in-xs-black-sabbath-tee-shi-489835.png?v=1790688152"
+        },
+        {
+          "id": "8883470532779",
+          "variant_id": "47424525992107",
+          "handle": "buki-barcelona-shirt-black",
+          "title": "Buki Barcelona Shirt - Black",
+          "price": 179.99,
+          "url": "https://us.meeeshop.com/products/buki-barcelona-shirt-black?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/Barcelona_Black.png?v=1790632023"
+        },
+        {
+          "id": "9041683873963",
+          "variant_id": "47971851075755",
+          "handle": "budweiser-king-of-beers-tee",
+          "title": "Budweiser King of Beers Tee",
+          "price": 119.99,
+          "url": "https://us.meeeshop.com/products/budweiser-king-of-beers-tee?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/budweiser-king-of-beers-tee-in-xs-budweiser-shirt-339499.jpg?v=1790688457"
+        },
+        {
+          "id": "8879311093931",
+          "variant_id": "47388102951083",
+          "handle": "2x1-long-sleeve-henley-top",
+          "title": "2x1 Long Sleeve Henley Top",
+          "price": 134.99,
+          "url": "https://us.meeeshop.com/products/2x1-long-sleeve-henley-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/2x1-long-sleeve-henley-top-1.jpg?v=1787716803"
+        }
+      ],
+      "tagged_at": "2026-11-03T03:53:07.758212+00:00",
+      "verified_at": "2026-11-03T03:53:07.758222+00:00"
+    },
+    "962222276629834707": {
+      "pin_id": "962222276629834707",
+      "pin_title": "DDK Make Myself Clear Mule Block Heels",
+      "original_link": "https://us.meeeshop.com/products/ddk-make-myself-clear-mule-block-heels?utm_source=pinterest&utm_medium=postdolphin.com&utm_campaign=scheduled-post&utid=e72f7b16460384dc5fed5851e51c9026",
+      "tagged_products": [
+        {
+          "id": "9073872175275",
+          "variant_id": "48110997995691",
+          "handle": "alma-booties-brown",
+          "title": "Alma Booties Brown",
+          "price": 169.99,
+          "url": "https://us.meeeshop.com/products/alma-booties-brown?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/alma-booties-brown-in-9-alma-boots-brown-shoe-121323.jpg?v=1791205681"
+        },
+        {
+          "id": "9073872011435",
+          "variant_id": "48110997012651",
+          "handle": "cecilia-slingback-green",
+          "title": "Cecilia Slingback Green",
+          "price": 159.99,
+          "url": "https://us.meeeshop.com/products/cecilia-slingback-green?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/cecilia-slingback-green-in-9-cecelia-slingback-cap-039979.jpg?v=1791205609"
+        },
+        {
+          "id": "9073872044203",
+          "variant_id": "48110997209259",
+          "handle": "alice-boots-brown",
+          "title": "Alice Boots Brown",
+          "price": 194.99,
+          "url": "https://us.meeeshop.com/products/alice-boots-brown?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/alice-boots-brown-in-9-alice-brown-boots-shoe-334891.png?v=1791205625"
+        },
+        {
+          "id": "9073872240811",
+          "variant_id": "48110998192299",
+          "handle": "alice-boots-black",
+          "title": "Alice Boots Black",
+          "price": 194.99,
+          "url": "https://us.meeeshop.com/products/alice-boots-black?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/alice-boots-black-in-9-alice-and-olivia-black-boot-350699.png?v=1791205712"
+        },
+        {
+          "id": "9073872208043",
+          "variant_id": "48110998421675",
+          "handle": "cecilia-slingback-black",
+          "title": "Cecilia Slingback Black",
+          "price": 159.99,
+          "url": "https://us.meeeshop.com/products/cecilia-slingback-black?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/cecilia-slingback-black-in-9-cecelia-slingback-cap-678379.jpg?v=1791205697"
+        },
+        {
+          "id": "9073872076971",
+          "variant_id": "48110997405867",
+          "handle": "alma-booties-black",
+          "title": "Alma Booties Black",
+          "price": 169.99,
+          "url": "https://us.meeeshop.com/products/alma-booties-black?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/alma-booties-black-in-9-shoe-597035.jpg?v=1791205644"
+        },
+        {
+          "id": "8905532375211",
+          "variant_id": "47546256785579",
+          "handle": "graceemma-butter-soft-pants-pink",
+          "title": "Butter Soft Pants, Pink",
+          "price": 89.99,
+          "url": "https://us.meeeshop.com/products/graceemma-butter-soft-pants-pink?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/butter-soft-pants-pink-1.jpg?v=1787717462"
+        },
+        {
+          "id": "8928275234987",
+          "variant_id": "47605694562475",
+          "handle": "bow-field-cozy-lounge-slipper",
+          "title": "Bow Field Cozy Lounge Slipper",
+          "price": 69.99,
+          "url": "https://us.meeeshop.com/products/bow-field-cozy-lounge-slipper?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/bow-field-cozy-lounge-slipper-1.jpg?v=1787675426"
+        },
+        {
+          "id": "8744047018155",
+          "variant_id": "46492119793835",
+          "handle": "btr-active-riding-tights",
+          "title": "Btr Active Riding Tights",
+          "price": 179.99,
+          "url": "https://us.meeeshop.com/products/btr-active-riding-tights?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/btr-active-riding-tights-1.jpg?v=1787715683"
+        },
+        {
+          "id": "8879309717675",
+          "variant_id": "47388092596395",
+          "handle": "basic-jogger",
+          "title": "Basic Jogger",
+          "price": 129.99,
+          "url": "https://us.meeeshop.com/products/basic-jogger?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/basic-jogger-1.jpg?v=1787716782"
+        },
+        {
+          "id": "8949207597227",
+          "variant_id": "47683561554091",
+          "handle": "breathable-wide-leg-pants-olive-two-tone",
+          "title": "Breathable Wide-leg Pants \u2013 Olive Two-tone Straight Fit",
+          "price": 99.99,
+          "url": "https://us.meeeshop.com/products/breathable-wide-leg-pants-olive-two-tone?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/breathable-wide-leg-pants-olive-two-tone-straight-fit-1.jpg?v=1787675724"
+        },
+        {
+          "id": "8905532211371",
+          "variant_id": "47546255868075",
+          "handle": "graceemma-butter-soft-pants-blue",
+          "title": "Butter Soft Pants, Blue",
+          "price": 89.99,
+          "url": "https://us.meeeshop.com/products/graceemma-butter-soft-pants-blue?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/butter-soft-pants-blue-1.jpg?v=1787717455"
+        },
+        {
+          "id": "8933199872171",
+          "variant_id": "47624633548971",
+          "handle": "blanche-pants-100-cotton-gauze",
+          "title": "Blanche Pants - 100% Cotton Gauze",
+          "price": 94.99,
+          "url": "https://us.meeeshop.com/products/blanche-pants-100-cotton-gauze?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/blanche-pants-100-cotton-gauze-1.jpg?v=1787675608"
+        },
+        {
+          "id": "8744047214763",
+          "variant_id": "46492122677419",
+          "handle": "adler-breech-petite",
+          "title": "Adler Breech - Petite",
+          "price": 189.99,
+          "url": "https://us.meeeshop.com/products/adler-breech-petite?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/AdlerPGray.jpg?v=1788222667"
+        },
+        {
+          "id": "8825278070955",
+          "variant_id": "47233237844139",
+          "handle": "boho-print-wide-leg-pants-with-pockets",
+          "title": "Boho. Print Wide Leg Pants with Pockets",
+          "price": 69.99,
+          "url": "https://us.meeeshop.com/products/boho-print-wide-leg-pants-with-pockets?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/boho-print-wide-leg-pants-with-pockets-1.jpg?v=1787716049"
+        }
+      ],
+      "tagged_at": "2026-11-05T03:46:02.439336+00:00",
+      "verified_at": "2026-11-05T03:46:02.439349+00:00"
+    },
+    "962222276629982227": {
+      "pin_id": "962222276629982227",
+      "pin_title": "Amore Garment-washed Fruit Graphic Tee",
+      "original_link": "https://us.meeeshop.com/products/amore-garment-washed-fruit-graphic-tee",
+      "tagged_products": [
+        {
+          "id": "8825276137643",
+          "variant_id": "47233226866859",
+          "handle": "argyle-print-button-front-jersey-top",
+          "title": "Argyle Print Button Front Jersey Top",
+          "price": 74.99,
+          "url": "https://us.meeeshop.com/products/argyle-print-button-front-jersey-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/argyle-print-button-front-jersey-top-1.jpg?v=1787716026"
+        },
+        {
+          "id": "9041685348523",
+          "variant_id": "47971860054187",
+          "handle": "but-first-rodeo-crop-top",
+          "title": "\"but First, Rodeo\" Crop Top",
+          "price": 64.99,
+          "url": "https://us.meeeshop.com/products/but-first-rodeo-crop-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/but-first-rodeo-crop-top-in-xs-but-first-coffee-to-071595.jpg?v=1790688976"
+        },
+        {
+          "id": "8931951018155",
+          "variant_id": "47618248376491",
+          "handle": "2x1-rib-stripe-tank-top-made-in-usa",
+          "title": "2x1 Rib Stripe Tank Top Made in USA",
+          "price": 84.99,
+          "url": "https://us.meeeshop.com/products/2x1-rib-stripe-tank-top-made-in-usa?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/2x1-rib-stripe-tank-top-made-in-usa-1.png?v=1787717884"
+        },
+        {
+          "id": "8931951116459",
+          "variant_id": "47618249851051",
+          "handle": "2x1-rib-solid-round-neck-tank-top-made-in-usa",
+          "title": "2x1 Rib Solid Round Neck Tank Top Made in USA",
+          "price": 84.99,
+          "url": "https://us.meeeshop.com/products/2x1-rib-solid-round-neck-tank-top-made-in-usa?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/2x1-rib-solid-round-neck-tank-top-made-in-usa-1.png?v=1787717890"
+        },
+        {
+          "id": "9041683120299",
+          "variant_id": "47971846226091",
+          "handle": "black-sabbath-baby-tee",
+          "title": "Black Sabbath Baby Tee",
+          "price": 64.99,
+          "url": "https://us.meeeshop.com/products/black-sabbath-baby-tee?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/black-sabbath-baby-tee-in-xs-black-sabbath-tee-shi-489835.png?v=1790688152"
+        },
+        {
+          "id": "9041688101035",
+          "variant_id": "47971872899243",
+          "handle": "my-love-is-a-cowboy-t-shirt",
+          "title": "\"my Love Is a Cowboy\" T-shirt",
+          "price": 64.99,
+          "url": "https://us.meeeshop.com/products/my-love-is-a-cowboy-t-shirt?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/my-love-is-a-cowboy-t-shirt-in-xs-love-stings-cowb-339179.png?v=1790689709"
+        },
+        {
+          "id": "8897484619947",
+          "variant_id": "47515499692203",
+          "handle": "bibi-flower-printed-short-dolman-blouse-top",
+          "title": "Bibi Flower Printed Short Dolman Blouse Top",
+          "price": 84.99,
+          "url": "https://us.meeeshop.com/products/bibi-flower-printed-short-dolman-blouse-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/bibi-flower-printed-short-dolman-blouse-top-1.webp?v=1787717402"
+        },
+        {
+          "id": "8869160681643",
+          "variant_id": "47351137042603",
+          "handle": "button-detailed-front-knit-with-contrast-sleeves-top",
+          "title": "Button Detailed Front Knit with Contrast Sleeves Top",
+          "price": 84.99,
+          "url": "https://us.meeeshop.com/products/button-detailed-front-knit-with-contrast-sleeves-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/button-detailed-front-knit-with-contrast-sleeves-top-1.jpg?v=1787716630"
+        },
+        {
+          "id": "9041683873963",
+          "variant_id": "47971851075755",
+          "handle": "budweiser-king-of-beers-tee",
+          "title": "Budweiser King of Beers Tee",
+          "price": 139.99,
+          "url": "https://us.meeeshop.com/products/budweiser-king-of-beers-tee?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/budweiser-king-of-beers-tee-in-xs-budweiser-shirt-339499.jpg?v=1790688457"
+        },
+        {
+          "id": "9041684267179",
+          "variant_id": "47971854516395",
+          "handle": "budweiser-raglan",
+          "title": "Budweiser Raglan",
+          "price": 149.99,
+          "url": "https://us.meeeshop.com/products/budweiser-raglan?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/budweiser-raglan-in-xs-budweiser-raglan-shirt-top-960939.jpg?v=1790688602"
+        },
+        {
+          "id": "9154446917803",
+          "variant_id": "48505615777963",
+          "handle": "clover-fine-knit-midi-cardi-cardigan-with-pockets-top",
+          "title": "Clover Fine Knit Midi Cardi Cardigan with Pockets Top",
+          "price": 74.99,
+          "url": "https://us.meeeshop.com/products/clover-fine-knit-midi-cardi-cardigan-with-pockets-top?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/clover-fine-knit-midi-cardi-cardigan-with-pockets-144747.jpg?v=1793681752"
+        },
+        {
+          "id": "9095815921835",
+          "variant_id": "48214590029995",
+          "handle": "chesapeake-top-striped-front-with-paris-map-on-back",
+          "title": "Chesapeake Top Striped Front with Paris Map on Back",
+          "price": 209.99,
+          "url": "https://us.meeeshop.com/products/chesapeake-top-striped-front-with-paris-map-on-back?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/8516222091455-cover_451b99c5-aaf6-44c0-b20b-64f133b2cd51.jpg?v=1794162921"
+        },
+        {
+          "id": "8888477024427",
+          "variant_id": "47454315282603",
+          "handle": "bibi-two-tone-rib-texured-knit-collared-top-with-zip-up",
+          "title": "Bibi Two Tone Rib Texured Knit Collared Top with Zip Up",
+          "price": 84.99,
+          "url": "https://us.meeeshop.com/products/bibi-two-tone-rib-texured-knit-collared-top-with-zip-up?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/bibi-two-tone-rib-texured-knit-collared-top-with-zip-up-1.webp?v=1787717050"
+        },
+        {
+          "id": "8970893426859",
+          "variant_id": "47735958995115",
+          "handle": "chesapeake-top-with-cheetah-back-panel",
+          "title": "Chesapeake Top with Cheetah Back Panel",
+          "price": 209.99,
+          "url": "https://us.meeeshop.com/products/chesapeake-top-with-cheetah-back-panel?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/8258239987903-cover.jpg?v=1794165367"
+        },
+        {
+          "id": "8782638055595",
+          "variant_id": "47103412011179",
+          "handle": "chesapeake-top-with-cups-on-the-back",
+          "title": "Chesapeake Top with Cups on the Back",
+          "price": 219.99,
+          "url": "https://us.meeeshop.com/products/chesapeake-top-with-cups-on-the-back?utm_source=pinterest&utm_medium=shoppable_pin_tag&utm_campaign=popular_pin",
+          "image_url": "https://cdn.shopify.com/s/files/1/0605/3992/8747/files/8024412684479-cover.jpg?v=1794110038"
+        }
+      ],
+      "tagged_at": "2026-11-13T04:09:21.429202+00:00",
+      "verified_at": "2026-11-13T04:09:21.429212+00:00"
     }
   },
-  "last_run": "2026-11-02T04:09:10.160133+00:00"
+  "last_run": "2026-11-13T04:09:21.429217+00:00"
 }

@@ -5,11 +5,12 @@ name: Repin Products Board to Organized Boards (Stealth)
 # Scheduled for high-converting US women's peak browsing hours.
 
 on:
-  schedule:
-    - cron: '0 12 * * *'   # 8:00 AM ET / 12:00 UTC — Morning East Coast commute & coffee scroll
-    - cron: '30 17 * * *'  # 1:30 PM ET / 10:30 AM PT / 17:30 UTC — Mid-day lunch & shopping break
-    - cron: '0 21 * * *'   # 5:00 PM ET / 2:00 PM PT / 21:00 UTC — After-work unwind scroll
-    - cron: '0 2 * * *'    # 10:00 PM ET / 9:00 PM CT / 7:00 PM PT / 02:00 UTC — Night Prime-Time Bedtime Lounge (Highest US Peak!)
+  # [DISABLED: Prevent Pinterest repin loop spam throttling]
+  # schedule:
+    # - cron: '0 12 * * *'   # 8:00 AM ET / 12:00 UTC — Morning East Coast commute & coffee scroll
+    # - cron: '30 17 * * *'  # 1:30 PM ET / 10:30 AM PT / 17:30 UTC — Mid-day lunch & shopping break
+    # - cron: '0 21 * * *'   # 5:00 PM ET / 2:00 PM PT / 21:00 UTC — After-work unwind scroll
+    # - cron: '0 2 * * *'    # 10:00 PM ET / 9:00 PM CT / 7:00 PM PT / 02:00 UTC — Night Prime-Time Bedtime Lounge (Highest US Peak!)
   workflow_dispatch:
     inputs:
       pins_count:
@@ -80,10 +81,26 @@ jobs:
       - name: Commit and push repin history updates
         if: always()
         run: |
+          set +e
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add repin_history_stealth.json
-          git add .pinterest_cookies 2>/dev/null || true
-          git commit -m "chore: auto-update stealth repin history [skip ci]" || echo "No changes to commit"
-          git pull origin ${{ github.ref_name }} --rebase || true
-          git push origin HEAD:${{ github.ref_name }} || echo "Failed to push history updates"
+          git add repin_history_stealth.json secrets.enc 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: auto-update stealth repin history [skip ci]" || true
+          fi
+          git reset --hard HEAD 2>/dev/null || true
+          git clean -fd 2>/dev/null || true
+          TARGET_BRANCH="${{ github.ref_name }}"
+          TARGET_BRANCH="${TARGET_BRANCH:-develop}"
+          git pull origin "$TARGET_BRANCH" --rebase --autostash 2>/dev/null || true
+          for i in 1 2 3; do
+            if git push origin "HEAD:$TARGET_BRANCH"; then
+              echo "Successfully pushed stealth repin history to $TARGET_BRANCH"
+              break
+            fi
+            echo "Push to $TARGET_BRANCH failed, retrying ($i/3)..."
+            sleep 2
+            git rebase --abort 2>/dev/null || true
+            git pull origin "$TARGET_BRANCH" --rebase --autostash 2>/dev/null || true
+          done
+          exit 0

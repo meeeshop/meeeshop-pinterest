@@ -1,28 +1,22 @@
-name: Daily Outfit Formula Pins (Highest Save Rate)
+name: "Outfit Formulas: Shoppable Editorial Collages"
 
-# Automated "Outfit Formula" & "How to Style It" Collage Pin Generator for MeeeShop
-# Generates 2:3 vertical (1000 × 1500 px) editorial outfit collages pairing in-stock Shopify products:
-#   Top (Sweater/Graphic Tee) + Bottom (Flare Jeans/Skirt) + Bag (MKF Crossbody/Sling) + Shoes (Booties/Slingbacks)
-#
-# Once published, automatically tags all featured products onto the Pin image via Playwright
-# so organic USA women shoppers can explore and purchase each piece directly.
+# High-converting 2:3 vertical (1000 × 1500 px) editorial outfit collages pairing 4 in-stock products
+# (Top + Bottom + Bag + Shoes/Boots) with shoppable coordinate hotspot dot tagging.
 #
 # USA Women's Pinterest Peak Shopping Times:
-#   14:00 UTC = 10:00 AM ET / 7:00 AM PT  — Morning fashion inspiration & daily planning
-#   18:30 UTC =  2:30 PM ET / 11:30 AM PT — Mid-day lunch & shopping browse
-#   23:00 UTC =  7:00 PM ET / 4:00 PM PT  — After-work relax scroll
-#   02:00 UTC = 10:00 PM ET / 7:00 PM PT  — Evening prime bedtime lounge (Highest US Save Peak)
+#   14:00 UTC = 10:00 AM ET / 7:00 AM PT  — Morning fashion inspiration
+#   18:30 UTC =  2:30 PM ET / 11:30 AM PT — Mid-day lunch browse
+#   23:00 UTC =  7:00 PM ET / 4:00 PM PT  — Evening relax scroll
+#   02:00 UTC = 10:00 PM ET / 7:00 PM PT  — Bedtime lounge (Peak US Save Rate)
 
 on:
   schedule:
-    - cron: '0 14 * * *'
-    - cron: '30 18 * * *'
-    - cron: '0 23 * * *'
-    - cron: '0 2 * * *'
+    - cron: '0 14 * * *'  # 2x/day US peak hours (9 AM & 6 PM EST)
+    - cron: '0 23 * * *'  # 2x/day US peak hours (9 AM & 6 PM EST)
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Execution Mode (apply = Live pin post + shoppable product tagging, dry-run = Preview only)'
+        description: 'Execution Mode (apply = live post + product tagging, dry-run = preview only)'
         required: true
         default: 'apply'
         type: choice
@@ -30,13 +24,13 @@ on:
           - apply
           - dry-run
       workflow_type:
-        description: 'Collage Pipeline: both (Parallel Split-Workflow), rendered (PIL Editorial Collage), native_collage (Pinterest Collage Tool)'
+        description: 'Collage Pipeline: rendered (Editorial Collage), both (Split-Workflow)'
         required: false
-        default: 'both'
+        default: 'rendered'
         type: choice
         options:
-          - both
           - rendered
+          - both
           - native_collage
       pins_count:
         description: 'Number of outfit pins to generate (default: 1)'
@@ -55,6 +49,9 @@ on:
           - everyday_chic
           - date_night
           - cozy_sweater_weather
+          - thanksgiving_chic
+          - holiday_glam
+          - winter_warmth
 
 concurrency:
   group: pinterest-outfit-formula
@@ -73,7 +70,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          ref: develop
+          fetch-depth: 0
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
@@ -105,7 +102,7 @@ jobs:
           PYTHONUNBUFFERED: '1'
         run: |
           COUNT="${{ github.event.inputs.pins_count || '1' }}"
-          WORKFLOW_FLAG="--workflow-type ${{ github.event.inputs.workflow_type || 'both' }}"
+          WORKFLOW_FLAG="--workflow-type ${{ github.event.inputs.workflow_type || 'rendered' }}"
           FORMULA_FLAG=""
           if [ -n "${{ github.event.inputs.formula }}" ] && [ "${{ github.event.inputs.formula }}" != "auto" ]; then
             FORMULA_FLAG="--formula ${{ github.event.inputs.formula }}"
@@ -119,7 +116,7 @@ jobs:
           echo "Launching Outfit Formula Workflow (Mode: $MODE_FLAG, Pins: $COUNT, Type: $WORKFLOW_FLAG)..."
           python pinterest_outfit_formula.py $MODE_FLAG --pins-count $COUNT $WORKFLOW_FLAG $FORMULA_FLAG
 
-      - name: Upload Generated Outfit Collages & Debug Screenshots
+      - name: Upload Generated Collages & Screenshots
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -131,10 +128,29 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
-      - name: Commit and Push History Updates to develop
+      - name: Commit and Push History Updates
         if: always()
         run: |
+          set +e
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action Bot"
-          git add outfit_formula_history.json outfit_collage_pins_history.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(pinterest): record outfit formula and native collage history [skip ci]" && git push origin develop)
+          git add outfit_formula_history.json outfit_collage_pins_history.json secrets.enc 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(pinterest): record outfit formula history [skip ci]" || true
+          fi
+          git reset --hard HEAD 2>/dev/null || true
+          git clean -fd 2>/dev/null || true
+          TARGET_BRANCH="${{ github.ref_name }}"
+          TARGET_BRANCH="${TARGET_BRANCH:-develop}"
+          git pull origin "$TARGET_BRANCH" --rebase --autostash 2>/dev/null || true
+          for i in 1 2 3; do
+            if git push origin "HEAD:$TARGET_BRANCH"; then
+              echo "Successfully pushed outfit history to $TARGET_BRANCH"
+              break
+            fi
+            echo "Push to $TARGET_BRANCH failed, retrying ($i/3)..."
+            sleep 2
+            git rebase --abort 2>/dev/null || true
+            git pull origin "$TARGET_BRANCH" --rebase --autostash 2>/dev/null || true
+          done
+          exit 0

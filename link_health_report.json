@@ -1,0 +1,410 @@
+{
+  "timestamp": "2026-11-29T15:16:46.683059+00:00",
+  "total_urls_in_history": 266,
+  "sampled_urls": 50,
+  "dead_404_count": 0,
+  "redirects_repaired": 0,
+  "rich_pin_ready_count": 24,
+  "results": [
+    {
+      "url": "https://us.meeeshop.com/products/cape-cod-top-with-neutral-ground-butterflies",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/abigail-corduroy-half-button-collared-long-sleeve-mini-dress",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/bahama-breeze-fit-all-sling-bag",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/and-the-why-full-size-double-layered-plaid-contrast-sweatshirt",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/basic-ribbed-tank",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/bibi-sequin-mardi-gras-striped-round-neck-sweatshirt",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/button-detailed-pu-black-leather-dress",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/buki-cinqo-single-shot-shirt-white",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/casual-hoodie-dress",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/buki-straight-skinny-legging-pant",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/bamboo-full-size-round-neck-drop-shoulder-t-shi",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/alaina-printed-flag-shoulder-bag",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/adalynn-plus-high-rise-boot-cut-jeans",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/boho-print-wide-leg-pants-with-pockets",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/buckle-up-denim-delight-dress",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/alice-boots-black",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/btr-active-riding-tights",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/amelia-striped-button-collar-long-sleeve-knit-cardigan-top",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/basic-jogger",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/breezy-tank-olive",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/alba-convertible-backpack-sling",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/bibi-christmas-plaid-exaggerated-shoulder-sleeves-top",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/graceemma-butter-soft-pants-slate-blue",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/ash-mini-dress-1",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/cape-cod-shirt-sea-life",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/astrid-shoulder-bag",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/anastasia-tummy-control-high-rise-wide-flare-jeans",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/calla-v-neck-pleated-tiered-maxi-dress",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/casual-summer-strap-shorts",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/breathable-wide-leg-pants-olive-two-tone",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/barely-translucent-crossbody-bag",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/bead-detail-sleeveless-top",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/arden-tee",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/arlena-crossbody-bag",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/bruna-tote-bag-and-wallet-set",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/ally-your-go-to-resort-style-skirt-100-cotton-gauze",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/alexa-high-rise-tapered-leg-mom-jeans",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/blue-by-slim-ultra-high-rise-90s-straight-jean",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/built-in-shorts-golf-skirt-made-in-usa",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/34-sleeve-rome-shirt-butterfly-print",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/buki-sleeveless-turtleneck-shirt",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/arlys-barrel-shoulder-bag",
+      "status_code": 200,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": true,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/allover-print-sleeveless-cross-back-cut-out-dress",
+      "status_code": 429,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/aztec-soft-knit-cardigan-with-tribal-pri",
+      "status_code": 429,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/bytos-raw-hem-distressed-mid-rise-crop-jeans",
+      "status_code": 429,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/alexandra-tote-bag-and-wallet-set",
+      "status_code": 429,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/all-tied-up-dress",
+      "status_code": 429,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/graceemma-butter-soft-shorts-pink",
+      "status_code": 429,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/graceemma-butter-soft-v-neck-top-blue",
+      "status_code": 429,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    },
+    {
+      "url": "https://us.meeeshop.com/products/brown-cow-spot-jeans",
+      "status_code": 429,
+      "is_404": false,
+      "redirect_created": false,
+      "rich_pin_ready": false,
+      "error": null
+    }
+  ]
+}

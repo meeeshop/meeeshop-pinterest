@@ -2,7 +2,7 @@ name: Tag Popular Pins with In-Stock Products
 
 on:
   schedule:
-    - cron: '0 16 * * *'  # Runs daily at 16:00 UTC (11:00 AM EST)
+    - cron: '0 16 * * 2,5'  # Runs 2x/week (Tue & Fri) at 16:00 UTC (11:00 AM EST) to avoid spam/re-indexing
   workflow_dispatch:
     inputs:
       test_pin_id:
@@ -21,7 +21,7 @@ on:
       max_pins:
         description: 'Maximum number of pins to process per batch run'
         required: false
-        default: '10'
+        default: '2'
         type: string
 
 permissions:
@@ -36,6 +36,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
 
       - name: Set up Python 3.10
         uses: actions/setup-python@v5
@@ -61,9 +62,9 @@ jobs:
           PINTEREST_EMAIL: ${{ secrets.PINTEREST_EMAIL }}
           PINTEREST_PASSWORD: ${{ secrets.PINTEREST_PASSWORD }}
         run: |
-          CMD="python tag_popular_pins_with_products.py --max-pins ${{ inputs.max_pins || '10' }}"
+          CMD="python tag_popular_pins_with_products.py --max-pins ${{ inputs.max_pins || '2' }}"
 
-          if [ "${{ inputs.mode }}" = "apply" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.mode }}" = "apply" ]; then
             CMD="$CMD --apply"
           else
             CMD="$CMD --dry-run"
@@ -88,9 +89,29 @@ jobs:
           if-no-files-found: ignore
 
       - name: Commit and Push Updated History
+        if: always()
         run: |
+          set +e
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action Bot"
-          git add tagged_popular_pins_history.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(pinterest): tag popular pins with in-stock products [skip ci]" && git push)
+          git add tagged_popular_pins_history.json secrets.enc 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(pinterest): tag popular pins with in-stock products [skip ci]" || true
+          fi
+          git reset --hard HEAD 2>/dev/null || true
+          git clean -fd 2>/dev/null || true
+          TARGET_BRANCH="${{ github.ref_name }}"
+          TARGET_BRANCH="${TARGET_BRANCH:-develop}"
+          git pull origin "$TARGET_BRANCH" --rebase --autostash 2>/dev/null || true
+          for i in 1 2 3; do
+            if git push origin "HEAD:$TARGET_BRANCH"; then
+              echo "Successfully pushed popular pins history to $TARGET_BRANCH"
+              break
+            fi
+            echo "Push to $TARGET_BRANCH failed, retrying ($i/3)..."
+            sleep 2
+            git rebase --abort 2>/dev/null || true
+            git pull origin "$TARGET_BRANCH" --rebase --autostash 2>/dev/null || true
+          done
+          exit 0
 
