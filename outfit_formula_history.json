@@ -6519,8 +6519,48 @@
           "role": "THE SHOES"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-01T04:35:19.848895+00:00",
+      "formula_id": "casual_fall",
+      "formula_title": "Casual Fall Weekend Outfit Inspo",
+      "pin_url": "https://www.pinterest.com/pin/962222276666465617/",
+      "pin_id": "962222276666465617",
+      "board": "Ad-only Pins",
+      "title": "Casual Fall Weekend Outfit Inspo - Easy Everyday Styling Formula | MeeeShop",
+      "tagged_products_count": 4,
+      "outfit_items": [
+        {
+          "id": "8782621802667",
+          "variant_id": "47103344017579",
+          "title": "Retrolicious Retro Boat Neck Top in Mustard",
+          "price": "74.99",
+          "role": "THE TOP"
+        },
+        {
+          "id": "8786744443051",
+          "variant_id": "47121536909483",
+          "title": "Elle Convertible Plush Top Handle Crossbody",
+          "price": "74.99",
+          "role": "THE BAG"
+        },
+        {
+          "id": "9138381324459",
+          "variant_id": "48434996379819",
+          "title": "Ava plus High Rise Crop Flare Jeans",
+          "price": "129.99",
+          "role": "THE DENIM"
+        },
+        {
+          "id": "9073872175275",
+          "variant_id": "48110997995691",
+          "title": "Alma Booties Brown",
+          "price": "209.99",
+          "role": "THE SHOES"
+        }
+      ]
     }
   ],
-  "last_run": "2026-11-30T03:59:24.829258+00:00",
-  "last_template_index": 5
+  "last_run": "2026-12-01T04:35:19.848916+00:00",
+  "last_template_index": 6
 }
