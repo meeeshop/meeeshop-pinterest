@@ -14573,6 +14573,52 @@
       "template": 6,
       "pin_url": "https://www.pinterest.com/pin/962222276666429893/",
       "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8818151391403,
+      "title": "Emory Park Selkie Shorts | MeeeShop US Boutique",
+      "board": "Shopify-us-meeeshop.myshopify.com",
+      "timestamp": "2026-12-01T07:57:15.707307",
+      "type": "video",
+      "style": "collage",
+      "template": 0,
+      "pin_url": "https://www.pinterest.com/pin/962222276666469309/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": "571466678443",
+      "article_id": "571466678443",
+      "title": "Striped Breton Knit Sweaters: French-Inspired Everyday Outfit Ideas",
+      "board": "Trendy & Timeless Fashion",
+      "timestamp": "2026-12-01T07:58:54.232365",
+      "type": "blog",
+      "style": "collage",
+      "template": 1,
+      "pin_url": "https://www.pinterest.com/pin/962222276666469335/",
+      "blog_url": "https://us.meeeshop.com/blogs/cardigans-sweaters-style-guide/striped-breton-knit-sweaters-french-inspired-everyday-outfit-ideas",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8879311585451,
+      "title": "Crisscross Tank - Chic Holiday Party Top for Women \u2014 MeeeShop",
+      "board": "Our Recommended Feminine Styles",
+      "timestamp": "2026-12-01T08:00:28.280534",
+      "type": "product",
+      "style": "collage",
+      "template": 2,
+      "pin_url": "https://www.pinterest.com/pin/962222276666469361/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8818157813931,
+      "title": "Emory Park Vale Mini Dress - Festive Green Plaid Mini for Holiday Parties \u2014 MeeeShop",
+      "board": "Rompers, Jumpsuits & Outfit Sets",
+      "timestamp": "2026-12-01T08:02:51.669250",
+      "type": "video",
+      "style": "hero",
+      "template": 3,
+      "pin_url": "https://www.pinterest.com/pin/962222276666469392/",
+      "source": "stealth_playwright"
     }
   ],
   "board_last_used": {
@@ -14694,11 +14740,14 @@
     "Creative Assets": "2026-11-28T23:02:13.389815",
     "Ad-only Pins": "2026-11-29T23:22:44.938430",
     "Zenana Women's Clothing, Dresses, Tops, Pants": "2026-11-29T23:25:20.009543",
-    "Chic & Cozy: Annie Wear Trends": "2026-11-29T23:27:53.151831"
+    "Chic & Cozy: Annie Wear Trends": "2026-11-29T23:27:53.151831",
+    "Shopify-us-meeeshop.myshopify.com": "2026-12-01T07:57:15.707307",
+    "Our Recommended Feminine Styles": "2026-12-01T08:00:28.280534",
+    "Rompers, Jumpsuits & Outfit Sets": "2026-12-01T08:02:51.669250"
   },
   "daily_count": 4,
-  "last_post_time": "2026-11-29T23:27:53.151831",
+  "last_post_time": "2026-12-01T08:02:51.669250",
   "board_rotation_cursor": 0,
-  "last_image_style": "clean",
-  "last_template_index": 6
+  "last_image_style": "hero",
+  "last_template_index": 3
 }
