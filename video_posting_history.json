@@ -989,11 +989,21 @@
       "board": "Dresses",
       "product_url": "https://us.meeeshop.com/products/flying-tomato-nautical-dot-denim-midi-dress",
       "posted_at": "2026-12-01T17:08:44.164624+00:00"
+    },
+    {
+      "product_id": "8744042889387",
+      "product_handle": "risen-full-size-high-rise-wide-straight-cuffed-patch-jeans-plus-size",
+      "product_title": "Risen Full Size High Rise Wide Straight Cuffed Patch Jeans plus Size",
+      "category": "bottoms",
+      "pin_id": "https://www.pinterest.com/pin/962222276666499979/",
+      "board": "Jeans",
+      "product_url": "https://us.meeeshop.com/products/risen-full-size-high-rise-wide-straight-cuffed-patch-jeans-plus-size",
+      "posted_at": "2026-12-02T11:31:41.058590+00:00"
     }
   ],
   "category_last_used": {
     "dresses": "2026-12-01T17:08:44.164609+00:00",
-    "bottoms": "2026-12-01T03:26:51.465460+00:00",
+    "bottoms": "2026-12-02T11:31:41.058573+00:00",
     "general": "2026-11-27T09:33:01.942332+00:00",
     "tops": "2026-11-29T21:05:52.646568+00:00"
   }
