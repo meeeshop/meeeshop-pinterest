@@ -14619,6 +14619,52 @@
       "template": 3,
       "pin_url": "https://www.pinterest.com/pin/962222276666469392/",
       "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8897139146923,
+      "title": "Ymi Women's Contour V-front Bootcut Jeans - Holiday Party Ready! \u2014 MeeeShop",
+      "board": "Ad-only Pins",
+      "timestamp": "2026-12-02T14:48:54.284756",
+      "type": "carousel",
+      "style": "hero",
+      "template": 4,
+      "pin_url": "https://www.pinterest.com/pin/962222276666504751/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9028753883307,
+      "title": "Verena Shoulder Bag - Chic Holiday Party Crossbody Essential \u2014 MeeeShop",
+      "board": "New Trendy Women Apparel, Shoes, Handbags & more",
+      "timestamp": "2026-12-02T14:51:28.370245",
+      "type": "video",
+      "style": "hero",
+      "template": 5,
+      "pin_url": "https://www.pinterest.com/pin/962222276666504804/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": "571694055595",
+      "article_id": "571694055595",
+      "title": "High-Waisted Skirt Outfit Formulas That Create an Hourglass Waistline",
+      "board": "Trendy & Timeless Fashion",
+      "timestamp": "2026-12-02T14:53:03.449284",
+      "type": "blog",
+      "style": "clean",
+      "template": 6,
+      "pin_url": "https://www.pinterest.com/pin/962222276666504864/",
+      "blog_url": "https://us.meeeshop.com/blogs/womens-skirts-style-guide/high-waisted-skirt-outfit-formulas-that-create-an-hourglass-waistline",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9041689051307,
+      "title": "The Bonnie Cropped Hoodie - Cobalt Top: Cozy, Chic & Holiday Ready \u2014 MeeeShop",
+      "board": "best selling products",
+      "timestamp": "2026-12-02T14:55:50.964476",
+      "type": "video",
+      "style": "collage",
+      "template": 0,
+      "pin_url": "https://www.pinterest.com/pin/962222276666504958/",
+      "source": "stealth_playwright"
     }
   ],
   "board_last_used": {
@@ -14738,16 +14784,18 @@
     "Western Boho Chic USA": "2026-11-28T22:57:30.154864",
     "Date Night Outfits USA": "2026-11-28T22:59:37.068472",
     "Creative Assets": "2026-11-28T23:02:13.389815",
-    "Ad-only Pins": "2026-11-29T23:22:44.938430",
+    "Ad-only Pins": "2026-12-02T14:48:54.284756",
     "Zenana Women's Clothing, Dresses, Tops, Pants": "2026-11-29T23:25:20.009543",
     "Chic & Cozy: Annie Wear Trends": "2026-11-29T23:27:53.151831",
     "Shopify-us-meeeshop.myshopify.com": "2026-12-01T07:57:15.707307",
     "Our Recommended Feminine Styles": "2026-12-01T08:00:28.280534",
-    "Rompers, Jumpsuits & Outfit Sets": "2026-12-01T08:02:51.669250"
+    "Rompers, Jumpsuits & Outfit Sets": "2026-12-01T08:02:51.669250",
+    "New Trendy Women Apparel, Shoes, Handbags & more": "2026-12-02T14:51:28.370245",
+    "best selling products": "2026-12-02T14:55:50.964476"
   },
   "daily_count": 4,
-  "last_post_time": "2026-12-01T08:02:51.669250",
+  "last_post_time": "2026-12-02T14:55:50.964476",
   "board_rotation_cursor": 0,
-  "last_image_style": "hero",
-  "last_template_index": 3
+  "last_image_style": "collage",
+  "last_template_index": 0
 }
