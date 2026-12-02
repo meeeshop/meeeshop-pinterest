@@ -999,10 +999,20 @@
       "board": "Jeans",
       "product_url": "https://us.meeeshop.com/products/risen-full-size-high-rise-wide-straight-cuffed-patch-jeans-plus-size",
       "posted_at": "2026-12-02T11:31:41.058590+00:00"
+    },
+    {
+      "product_id": "8745258942635",
+      "product_handle": "flying-tomato-classic-bloom-day-woven-midi-dress",
+      "product_title": "Flying Tomato Classic Bloom Day Woven Midi Dress",
+      "category": "dresses",
+      "pin_id": "https://www.pinterest.com/pin/962222276666516830/",
+      "board": "Dresses",
+      "product_url": "https://us.meeeshop.com/products/flying-tomato-classic-bloom-day-woven-midi-dress",
+      "posted_at": "2026-12-02T22:31:09.392008+00:00"
     }
   ],
   "category_last_used": {
-    "dresses": "2026-12-01T17:08:44.164609+00:00",
+    "dresses": "2026-12-02T22:31:09.391992+00:00",
     "bottoms": "2026-12-02T11:31:41.058573+00:00",
     "general": "2026-11-27T09:33:01.942332+00:00",
     "tops": "2026-11-29T21:05:52.646568+00:00"
