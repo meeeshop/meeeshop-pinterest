@@ -34,9 +34,15 @@ import requests
 from gtts import gTTS
 from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 try:
-    from moviepy.editor import AudioFileClip, CompositeAudioClip, VideoClip, concatenate_videoclips
+    from moviepy.editor import (
+        AudioFileClip, CompositeAudioClip, CompositeVideoClip,
+        ImageClip, VideoClip, VideoFileClip, concatenate_videoclips,
+    )
 except ImportError:
-    from moviepy import AudioFileClip, CompositeAudioClip, VideoClip, concatenate_videoclips
+    from moviepy import (
+        AudioFileClip, CompositeAudioClip, CompositeVideoClip,
+        ImageClip, VideoClip, VideoFileClip, concatenate_videoclips,
+    )
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from secrets_manager import inject_to_env, get_secret
@@ -65,6 +71,7 @@ MAX_PINS_PER_RUN = int(os.getenv("MAX_PINS_PER_RUN", "3"))
 DRY_RUN = os.getenv("DRY_RUN", "false").lower() in ("1", "true", "yes")
 MAX_VIDEO_SIZE_MB = 100
 BRAND_NAME = os.getenv("BRAND_NAME", "MeeeShop US Boutique")
+VIDEO_AUDIO_MODE = os.getenv("VIDEO_AUDIO_MODE", "mix").lower()  # "music_only", "voice_and_music", or "mix"
 GTTS_TLD = "com"  # US Accent for gTTS voiceover
 GTTS_LANG = "en"
 
@@ -94,6 +101,7 @@ CLIP_DURATION     = 2.8    # seconds per product image slide (allows shoppers to
 VOICEOVER_DURATION = 11    # synchronized voiceover duration in seconds
 OUT_DIR           = Path(__file__).parent / "generated_videos"
 OUT_DIR.mkdir(exist_ok=True)
+ANIMATED_HOOKS_DIR = Path(__file__).parent / "animated_hooks"
 
 FORMATS = [
     {"badge": "OOTD",          "cta": "Shop The Look",        "badge_color": (255, 200, 50)},
@@ -318,6 +326,7 @@ def _compose_frame(
     slide_idx: int = 0,
     total_slides: int = 4,
     highlights: Optional[Dict] = None,
+    overlay_only: bool = False,
 ) -> Image.Image:
     """
     Compose 9:16 vertical video frame (1080x1920) with frame-by-frame feature breakdown:
@@ -326,26 +335,27 @@ def _compose_frame(
     - Scene 2: Fabric & Stretch Focus with Arrow Callout
     - Scene 3+: Social Proof, Shipping Offer & Final Shop CTA
     """
-    w, h   = VIDEO_W, VIDEO_H
-    canvas = bg.copy()
+    w, h = VIDEO_W, VIDEO_H
+    if not overlay_only:
+        canvas = bg.copy()
 
-    pw, ph  = product_img.size
-    base_sc = max(h / ph, w / pw)
-    cur_sc  = base_sc * product_scale
-    nw, nh  = max(1, int(pw * cur_sc)), max(1, int(ph * cur_sc))
-    
-    fg = product_img.resize((nw, nh), Image.LANCZOS)
-    if angle != 0:
-        fg = fg.rotate(angle, resample=Image.BICUBIC, expand=True)
-    
-    fw, fh = fg.size
-    x_pos = (w - fw) // 2 + int(x_offset)
-    y_pos = (h - fh) // 2 + int(y_offset)
-    
-    if fg.mode == "RGBA":
-        canvas.paste(fg, (x_pos, y_pos), fg)
-    else:
-        canvas.paste(fg, (x_pos, y_pos))
+        pw, ph  = product_img.size
+        base_sc = max(h / ph, w / pw)
+        cur_sc  = base_sc * product_scale
+        nw, nh  = max(1, int(pw * cur_sc)), max(1, int(ph * cur_sc))
+
+        fg = product_img.resize((nw, nh), Image.LANCZOS)
+        if angle != 0:
+            fg = fg.rotate(angle, resample=Image.BICUBIC, expand=True)
+
+        fw, fh = fg.size
+        x_pos = (w - fw) // 2 + int(x_offset)
+        y_pos = (h - fh) // 2 + int(y_offset)
+
+        if fg.mode == "RGBA":
+            canvas.paste(fg, (x_pos, y_pos), fg)
+        else:
+            canvas.paste(fg, (x_pos, y_pos))
 
     # RGBA overlay for frosted pills and gradient vignettes
     overlay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -504,6 +514,9 @@ def _compose_frame(
         ov_draw.rounded_rectangle([bx1, by1, bx1 + cta_btn_w, by1 + cta_btn_h], radius=cta_btn_h // 2, fill=(255, 255, 255, 250))
         ov_draw.text((w // 2, by1 + 24), "TAP TO SHOP YOUR SIZE  →  US.MEEESHOP.COM", fill=(15, 15, 20, 255), font=_font(30, bold=True), anchor="mm")
 
+    if overlay_only:
+        return overlay
+
     # Composite overlay onto canvas
     img = Image.alpha_composite(canvas.convert("RGBA"), overlay).convert("RGB")
     return img
@@ -589,9 +602,61 @@ def _slide_clip(
     return VideoClip(make_frame, duration=CLIP_DURATION).set_fps(FPS)
 
 
+def _build_animated_hook_scene(
+    hook_mp4_path: Path,
+    title: str,
+    price: str,
+    url: str,
+    fmt: Dict,
+    total_slides: int,
+    highlights: Optional[Dict],
+    handle: str,
+) -> Tuple[Optional[VideoClip], Optional[str]]:
+    """
+    Load a Wan 2.2 animated hook MP4, upscale/crop to 1080x1920,
+    and composite the Scene 0 text overlay + CTA pill on every frame.
+    """
+    try:
+        raw_clip = VideoFileClip(str(hook_mp4_path)).without_audio()
+        rw, rh = raw_clip.size
+        scale = max(VIDEO_W / rw, VIDEO_H / rh)
+        nw, nh = max(VIDEO_W, int(round(rw * scale))), max(VIDEO_H, int(round(rh * scale)))
+        x0 = (nw - VIDEO_W) // 2
+        y0 = (nh - VIDEO_H) // 2
+
+        overlay_rgba = _compose_frame(
+            bg=None,
+            product_img=None,
+            title=title,
+            price=price,
+            url=url,
+            fmt=fmt,
+            slide_idx=0,
+            total_slides=total_slides,
+            highlights=highlights,
+            overlay_only=True,
+        ).convert("RGBA")
+
+        def apply_scene0_overlay(frame: np.ndarray) -> np.ndarray:
+            im = Image.fromarray(frame).resize((nw, nh), Image.LANCZOS)
+            im = im.crop((x0, y0, x0 + VIDEO_W, y0 + VIDEO_H)).convert("RGBA")
+            composited = Image.alpha_composite(im, overlay_rgba).convert("RGB")
+            return np.array(composited)
+
+        hook_scene = raw_clip.fl_image(apply_scene0_overlay).set_fps(FPS)
+        thumb_frame = apply_scene0_overlay(raw_clip.get_frame(min(0.5, max(0.0, raw_clip.duration - 0.1))))
+        thumb_path = _save_thumbnail(Image.fromarray(thumb_frame), handle)
+        logger.info(f"Using animated hook clip for Scene 0: {hook_mp4_path.name} ({raw_clip.duration:.2f}s)")
+        return hook_scene, thumb_path
+    except Exception as e:
+        logger.warning(f"Failed to load animated hook {hook_mp4_path}: {e} — falling back to static Scene 0")
+        return None, None
+
+
 def build_video(product: Dict, fmt: Dict, bg_colors: List[tuple], store_base_url: str) -> Optional[Tuple[str, str]]:
     """
     Build a multi-scene feature-progression product video (9:16 vertical 1080x1920) with audio & voiceover.
+    Uses animated_hooks/<handle>.mp4 as Scene 0 when available, otherwise falls back to static slides.
     Returns tuple (video_path, thumbnail_path) or None on failure.
     """
     title  = product["title"]
@@ -615,17 +680,36 @@ def build_video(product: Dict, fmt: Dict, bg_colors: List[tuple], store_base_url
     clips   = []
     thumb_path = None
 
-    for i, img_data in enumerate(images[:4]):
+    hook_mp4 = ANIMATED_HOOKS_DIR / f"{handle}.mp4"
+    slide_images = images[:4]
+    if hook_mp4.exists():
+        hook_clip, hook_thumb = _build_animated_hook_scene(
+            hook_mp4_path=hook_mp4,
+            title=title,
+            price=price,
+            url=url,
+            fmt=fmt,
+            total_slides=min(4, max(2, len(images))),
+            highlights=highlights,
+            handle=handle,
+        )
+        if hook_clip is not None:
+            clips.append(hook_clip)
+            thumb_path = hook_thumb
+            slide_images = images[1:4] if len(images) > 1 else images[:1]
+
+    for idx_s, img_data in enumerate(slide_images):
+        i = idx_s + (1 if hook_mp4.exists() and clips else 0)
         prod_img = _load_product_image(img_data["src"])
         if prod_img is None:
             continue
-            
+
         from PIL import ImageFilter
         bg_r = prod_img.resize((VIDEO_W, VIDEO_H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(30)).point(lambda p: p * 0.6)
-        
+
         effects  = ["zoom_in", "zoom_out", "slide_left", "slide_right", "slide_up", "slide_down"]
         effect   = effects[i % len(effects)]
-        show_url = (i == len(images[:4]) - 1)
+        show_url = (idx_s == len(slide_images) - 1)
         clip     = _slide_clip(bg_r, prod_img, title, price, url, fmt, effect, show_url, slide_idx=i, total_slides=min(4, len(images)), highlights=highlights)
         clips.append(clip)
 
@@ -645,43 +729,60 @@ def build_video(product: Dict, fmt: Dict, bg_colors: List[tuple], store_base_url
     video = concatenate_videoclips(clips, method="compose")
     total_secs = video.duration
 
-    with tempfile.TemporaryDirectory() as tmp:
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         audio_clips = []
+        if VIDEO_AUDIO_MODE == "music_only":
+            use_voiceover = False
+        elif VIDEO_AUDIO_MODE == "voice_and_music":
+            use_voiceover = True
+        else:
+            # "mix" mode: 50/50 split between music-only aesthetic & voiceover+music
+            use_voiceover = random.choice([True, False])
+
         music_track = _pick_music_track()
         if music_track and os.path.exists(music_track):
             try:
                 bg_m = AudioFileClip(music_track)
-                if bg_m.duration < total_secs:
+                # Start 15-45s into the track so the beat hits immediately in the hook
+                if bg_m.duration > total_secs + 45:
+                    start_offset = random.uniform(15.0, min(45.0, bg_m.duration - total_secs - 1.0))
+                    bg_m = bg_m.subclip(start_offset, start_offset + total_secs)
+                elif bg_m.duration < total_secs:
                     n_loops = int(math.ceil(total_secs / bg_m.duration)) + 1
                     from moviepy.editor import concatenate_audioclips
-                    bg_m = concatenate_audioclips([bg_m] * n_loops)
-                bg_m = bg_m.subclip(0, total_secs).volumex(0.28)
+                    bg_m = concatenate_audioclips([bg_m] * n_loops).subclip(0, total_secs)
+                else:
+                    bg_m = bg_m.subclip(0, total_secs)
+
+                music_vol = 0.25 if use_voiceover else 0.85
+                bg_m = bg_m.volumex(music_vol).audio_fadein(0.4).audio_fadeout(0.8)
                 audio_clips.append(bg_m)
-                logger.info(f"Music track mixed: {os.path.basename(music_track)}")
+                logger.info(f"Music track mixed ({'with VO' if use_voiceover else 'music-only'} @ vol={music_vol}): {os.path.basename(music_track)}")
             except Exception as e:
                 logger.warning(f"Music load failed: {e}")
 
-        # Natural Influencer Voiceover synchronized with fit & benefits
-        vo_path = os.path.join(tmp, "voiceover.mp3")
-        c1 = highlights.get("callout_waist", {})
-        c4 = highlights.get("callout_fabric", {})
-        waist_benefit = c1.get("title", "contour waistband")
-        fabric_benefit = c4.get("title", "premium stretch comfort")
+        if use_voiceover:
+            # Natural Influencer Voiceover synchronized with fit & benefits
+            vo_path = os.path.join(tmp, "voiceover.mp3")
+            c1 = highlights.get("callout_waist", {})
+            c4 = highlights.get("callout_fabric", {})
+            waist_benefit = c1.get("title", "contour waistband")
+            fabric_benefit = c4.get("title", "premium stretch comfort")
 
-        vo_text = (
-            f"Check out the new {title} at MeeeShop. "
-            f"Designed with a {waist_benefit} and {fabric_benefit} that moves with you. "
-            f"Tap to shop your size with fast, free US shipping today at us.meeeshop.com!"
-        )
-        try:
-            gTTS(text=vo_text, lang="en", tld="us").save(vo_path)
-            vo = AudioFileClip(vo_path)
-            if vo.duration > total_secs:
-                vo = vo.subclip(0, total_secs - 0.5)
-            audio_clips.append(vo.set_start(0.5).volumex(1.15))
-            logger.info(f"Synchronized voiceover generated ({vo.duration:.1f}s)")
-        except Exception as e:
-            logger.warning(f"gTTS voiceover failed: {e}")
+            vo_text = (
+                f"Check out the new {title} at MeeeShop. "
+                f"Designed with a {waist_benefit} and {fabric_benefit} that moves with you. "
+                f"Tap to shop your size with fast, free US shipping today at us.meeeshop.com!"
+            )
+            try:
+                gTTS(text=vo_text, lang="en", tld="us").save(vo_path)
+                vo = AudioFileClip(vo_path)
+                if vo.duration > total_secs:
+                    vo = vo.subclip(0, total_secs - 0.5)
+                audio_clips.append(vo.set_start(0.5).volumex(1.15))
+                logger.info(f"Synchronized voiceover generated ({vo.duration:.1f}s)")
+            except Exception as e:
+                logger.warning(f"gTTS voiceover failed: {e}")
 
         if audio_clips:
             video = video.set_audio(CompositeAudioClip(audio_clips))
@@ -694,8 +795,12 @@ def build_video(product: Dict, fmt: Dict, bg_colors: List[tuple], store_base_url
             remove_temp=True, verbose=False, logger=None,
             ffmpeg_params=["-crf", "18", "-preset", "fast", "-b:a", "192k"],
         )
-
-    video.close()
+        video.close()
+        for ac in audio_clips:
+            try:
+                ac.close()
+            except Exception:
+                pass
     size_mb = os.path.getsize(out_path) / 1_048_576
     logger.info(f"Rendered video: {os.path.basename(out_path)} ({size_mb:.1f} MB)")
     return (out_path, thumb_path)
@@ -836,11 +941,20 @@ def run_video_posting() -> None:
         logger.info("All products are within the repost cooldown window — skipping execution to avoid spam.")
         return
 
-    # Pick products for this run using category LRU rotation
+    # Pick products for this run: prioritize products with animated_hooks/<handle>.mp4 first
     from pinterest_daily_v2 import select_next_product_lru
     used_indices = set()
     to_post = []
-    for _ in range(min(MAX_PINS_PER_RUN, len(available))):
+    if ANIMATED_HOOKS_DIR.exists():
+        for idx_a, prod_a in enumerate(available):
+            if len(to_post) >= MAX_PINS_PER_RUN:
+                break
+            if (ANIMATED_HOOKS_DIR / f"{prod_a.get('handle', '')}.mp4").exists():
+                used_indices.add(idx_a)
+                to_post.append(prod_a)
+                logger.info(f"Prioritizing product with animated hook: {prod_a.get('handle')}")
+
+    for _ in range(min(MAX_PINS_PER_RUN, len(available)) - len(to_post)):
         s_idx = select_next_product_lru(available, used_indices, history)
         if s_idx is not None:
             used_indices.add(s_idx)
