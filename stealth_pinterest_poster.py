@@ -583,7 +583,7 @@ class StealthPinterestPoster:
                     try:
                         cover_set = False
 
-                        # Wait up to 15s for Pinterest to process the video and expose cover upload controls
+                        # Wait up to 8s for Pinterest to process the video and expose cover upload controls
                         cover_trigger_selectors = [
                             '[data-test-id="video-cover-image-upload"]',
                             'button:has-text("Change cover")',
@@ -592,30 +592,20 @@ class StealthPinterestPoster:
                             'button:has-text("Upload cover image")',
                             '[aria-label="Choose cover image"]',
                             '[aria-label="Video cover image"]',
-                            '[aria-label*="cover" i]',
                         ]
-                        inputs = []
-                        for _wait in range(15):
-                            inputs = page.query_selector_all('input[type="file"]')
-                            if len(inputs) >= 2:
-                                break
-                            clicked_trigger = False
+                        inputs = page.query_selector_all('input[type="file"]')
+                        if len(inputs) < 2:
                             for csel in cover_trigger_selectors:
                                 try:
                                     cel = page.query_selector(csel)
                                     if cel and cel.is_visible():
                                         cel.click(force=True)
                                         time.sleep(1.5)
-                                        logger.info(f"✓ Clicked video cover trigger: {csel}")
-                                        clicked_trigger = True
+                                        logger.info(f"✓ Clicked video cover trigger once: {csel}")
                                         break
                                 except Exception:
                                     continue
-                            if clicked_trigger:
-                                inputs = page.query_selector_all('input[type="file"]')
-                                if len(inputs) >= 2:
-                                    break
-                            time.sleep(1)
+                            inputs = page.query_selector_all('input[type="file"]')
 
                         if len(inputs) > 1:
                             # We have the cover slot! Now get the image to upload
@@ -784,41 +774,49 @@ class StealthPinterestPoster:
                     browser.close()
                     return success, live_url
 
-                # Otherwise click the main Publish button
-                logger.info("🚀 Clicking Publish pin button...")
+                # Otherwise wait up to 20s for the main Publish button to become enabled (videos need upload processing time)
+                logger.info("🚀 Waiting for Publish pin button...")
                 publish_selectors = [
                     'button[data-test-id="pin-builder-save-button"]',
                     '[data-test-id="save-pin-button"]',
+                    '[data-test-id="storyboard-creation-nav-done-button"]',
                     'button:has-text("Publish")',
                     'button[aria-label="Save"]',
-                    '[data-test-id="board-dropdown-save-button"]',
-                    'button:has-text("Save")',
                 ]
                 publish_btn = None
-                for sel in publish_selectors:
-                    btns = page.query_selector_all(sel)
-                    for btn in btns:
-                        if btn.is_visible() and not btn.is_disabled():
-                            publish_btn = btn
-                            logger.info(f"Found active publish button using: {sel}")
+                for _pwait in range(20):
+                    for sel in publish_selectors:
+                        btns = page.query_selector_all(sel)
+                        for btn in btns:
+                            if btn.is_visible() and not btn.is_disabled():
+                                publish_btn = btn
+                                logger.info(f"Found active publish button using: {sel}")
+                                break
+                        if publish_btn:
                             break
                     if publish_btn:
                         break
+                    time.sleep(1)
 
                 if publish_btn:
                     try:
                         publish_btn.scroll_into_view_if_needed()
-                        publish_btn.click(timeout=8000)
+                        publish_btn.click(force=True, timeout=8000)
                     except Exception as e:
                         logger.warning(f"Publish button click intercepted ({e}), trying evaluate click...")
                         try:
                             page.evaluate("(el) => el.click()", publish_btn)
                         except Exception:
                             pass
-                    time.sleep(2)
+                    time.sleep(3)
                 else:
-                    logger.warning("No Publish button found — assuming auto-published")
-                    time.sleep(2)
+                    logger.error("❌ No active Publish button found after 20s — pin was NOT published")
+                    try:
+                        page.screenshot(path=str(ROOT / "stealth_error_screenshot.png"))
+                    except Exception:
+                        pass
+                    browser.close()
+                    return False, "No active Publish button found"
 
                 success, live_url = self._verify_and_get_live_pin_url(page, captured_urls, context, timeout_sec=25)
                 browser.close()
@@ -1186,13 +1184,13 @@ class StealthPinterestPoster:
                 success_found = True
                 break
 
-            # 3. Extract href from 'See your Pin' / 'View' links in DOM
+            # 3. Extract href from explicit 'See your Pin' / 'View Pin' links in DOM (never generic a[href*="/pin/"])
             pin_link_selectors = [
-                'a[href*="/pin/"]',
                 'a:has-text("See your Pin")',
                 'a:has-text("View Pin")',
-                'a:has-text("View")',
                 '[data-test-id="see-your-pin"]',
+                '[data-test-id="see-pin-button"]',
+            ]
                 '[data-test-id="view-pin-button"]',
                 '[data-test-id="saved-to-board"] a',
             ]
