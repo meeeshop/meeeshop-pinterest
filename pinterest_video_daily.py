@@ -900,6 +900,18 @@ def build_video(product: Dict, fmt: Dict, bg_colors: List[tuple], store_base_url
                 pass
     size_mb = os.path.getsize(out_path) / 1_048_576
     logger.info(f"Rendered video: {os.path.basename(out_path)} ({size_mb:.1f} MB)")
+    try:
+        import subprocess
+        probe = subprocess.run(
+            ["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=codec_name,sample_rate", "-of", "default=noprint_wrappers=1", out_path],
+            capture_output=True, text=True, timeout=10,
+        )
+        if probe.stdout.strip():
+            logger.info(f"✓ Audio stream verified: {probe.stdout.strip().replace(chr(10), ', ')}")
+        else:
+            logger.warning("⚠ No audio stream detected in rendered video!")
+    except Exception:
+        pass
     return (out_path, thumb_path)
 
 
