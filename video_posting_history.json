@@ -949,10 +949,20 @@
       "board": "Jeans",
       "product_url": "https://us.meeeshop.com/products/judy-blue-full-size-high-waist-wide-leg-jeans-with-skewed-inseam-plus",
       "posted_at": "2026-12-03T12:53:12.911181+00:00"
+    },
+    {
+      "product_id": "8740257104043",
+      "product_handle": "hyfve-sleeveless-collared-shirred-mini-dress",
+      "product_title": "Hyfve Sleeveless Collared Shirred Mini Dress",
+      "category": "dresses",
+      "pin_id": "https://www.pinterest.com/pin/962222276666532826/",
+      "board": "Dresses",
+      "product_url": "https://us.meeeshop.com/products/hyfve-sleeveless-collared-shirred-mini-dress",
+      "posted_at": "2026-12-03T13:06:35.664635+00:00"
     }
   ],
   "category_last_used": {
-    "dresses": "2026-12-03T12:16:24.059548+00:00",
+    "dresses": "2026-12-03T13:06:35.664618+00:00",
     "bottoms": "2026-12-03T12:53:12.911166+00:00",
     "general": "2026-11-27T09:33:01.942332+00:00",
     "tops": "2026-12-03T12:30:41.863676+00:00"
