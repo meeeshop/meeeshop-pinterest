@@ -774,17 +774,19 @@ class StealthPinterestPoster:
                     browser.close()
                     return success, live_url
 
-                # Otherwise wait up to 20s for the main Publish button to become enabled (videos need upload processing time)
+                # Otherwise wait up to 25s for the main Publish button to become enabled (videos need upload processing time)
                 logger.info("🚀 Waiting for Publish pin button...")
                 publish_selectors = [
                     'button[data-test-id="pin-builder-save-button"]',
                     '[data-test-id="save-pin-button"]',
                     '[data-test-id="storyboard-creation-nav-done-button"]',
                     'button:has-text("Publish")',
+                    '[data-test-id="board-dropdown-save-button"]',
                     'button[aria-label="Save"]',
+                    'button:has-text("Save")',
                 ]
                 publish_btn = None
-                for _pwait in range(20):
+                for _pwait in range(25):
                     for sel in publish_selectors:
                         btns = page.query_selector_all(sel)
                         for btn in btns:
@@ -797,6 +799,18 @@ class StealthPinterestPoster:
                     if publish_btn:
                         break
                     time.sleep(1)
+
+                if not publish_btn:
+                    # Log visible buttons for diagnostics if Publish remained disabled/missing
+                    try:
+                        vis_btns = [
+                            (b.inner_text().strip()[:30], b.get_attribute("data-test-id"), b.is_disabled())
+                            for b in page.query_selector_all("button")
+                            if b.is_visible()
+                        ]
+                        logger.error(f"Visible buttons on page: {vis_btns[:15]}")
+                    except Exception:
+                        pass
 
                 if publish_btn:
                     try:
