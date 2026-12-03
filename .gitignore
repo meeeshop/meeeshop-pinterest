@@ -81,3 +81,6 @@ chromedriver
 .pinterest_cookies
 .pinterest_cookies_b64
 .pinterest_creds/
+
+!animated_hooks/
+!animated_hooks/*.mp4
