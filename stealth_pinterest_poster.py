@@ -1190,7 +1190,6 @@ class StealthPinterestPoster:
                 'a:has-text("View Pin")',
                 '[data-test-id="see-your-pin"]',
                 '[data-test-id="see-pin-button"]',
-            ]
                 '[data-test-id="view-pin-button"]',
                 '[data-test-id="saved-to-board"] a',
             ]
