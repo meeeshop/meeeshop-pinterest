@@ -30,6 +30,14 @@ on:
         options:
           - '1'
           - '2'
+      animate_hook:
+        description: 'Animate Scene 0 via Wan 2.2 (nifty-vid) if not already cached in animated_hooks/'
+        required: false
+        default: 'true'
+        type: choice
+        options:
+          - 'true'
+          - 'false'
 
 concurrency:
   group: pinterest-video-pins
@@ -82,6 +90,7 @@ jobs:
           PINTEREST_PASSWORD: ${{ secrets.PINTEREST_PASSWORD }}
           MAX_PINS_PER_RUN: ${{ github.event.inputs.pins_per_run || '1' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          ANIMATE_HOOK: ${{ github.event.inputs.animate_hook || 'true' }}
         run: |
           echo "Launching Pinterest Vertical Video Pin Generator..."
           python pinterest_video_daily.py

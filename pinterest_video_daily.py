@@ -70,6 +70,7 @@ _AUDIO_DIR = Path(__file__).parent / "audio"
 
 MAX_PINS_PER_RUN = int(os.getenv("MAX_PINS_PER_RUN", "3"))
 DRY_RUN = os.getenv("DRY_RUN", "false").lower() in ("1", "true", "yes")
+ANIMATE_HOOK = os.getenv("ANIMATE_HOOK", "true").lower() in ("1", "true", "yes")
 MAX_VIDEO_SIZE_MB = 100
 BRAND_NAME = os.getenv("BRAND_NAME", "MeeeShop US Boutique")
 VIDEO_AUDIO_MODE = os.getenv("VIDEO_AUDIO_MODE", "mix").lower()  # "music_only", "voice_and_music", or "mix"
@@ -603,6 +604,99 @@ def _slide_clip(
     return VideoClip(make_frame, duration=CLIP_DURATION).set_fps(FPS)
 
 
+def _generate_nifty_hook_live(img_url: str, handle: str, out_mp4: Path, max_retries: int = 2) -> bool:
+    """
+    Live-generate a 3.5-4.5s Wan 2.2 animated hook MP4 via nifty-vid using Playwright.
+    Retries up to max_retries times with 15s backoff; returns False on failure so static fallback runs.
+    """
+    import base64
+    from playwright.sync_api import sync_playwright
+
+    prompt = (
+        "Slow smooth camera push-in, gentle natural breeze in hair and fabric, "
+        "subtle confident pose shift, studio boutique lighting, keep clothing details identical."
+    )
+    out_mp4.parent.mkdir(parents=True, exist_ok=True)
+    tmp_img = out_mp4.with_suffix(".jpg")
+    try:
+        r = requests.get(img_url, timeout=30)
+        r.raise_for_status()
+        tmp_img.write_bytes(r.content)
+    except Exception as e:
+        logger.warning(f"[nifty-vid] Failed to download product image for animation: {e}")
+        return False
+
+    for attempt in range(1, max_retries + 1):
+        logger.info(f"[nifty-vid] Attempt {attempt}/{max_retries}: animating '{handle}' via Wan 2.2...")
+        try:
+            with sync_playwright() as p:
+                browser = p.chromium.launch(headless=True, args=["--no-sandbox", "--disable-setuid-sandbox"])
+                context = browser.new_context(accept_downloads=True, viewport={"width": 1280, "height": 900})
+                page = context.new_page()
+                page.goto("https://igorcsis.github.io/nifty-vid/", wait_until="networkidle", timeout=45000)
+                page.locator('input[type="file"]').set_input_files(str(tmp_img))
+                time.sleep(1)
+                page.locator("#prompt").fill(prompt)
+                time.sleep(0.5)
+                page.locator('button:has-text("Generate video")').click()
+
+                t_start = time.time()
+                video_src = None
+                while time.time() - t_start < 180:
+                    vids = page.locator("video")
+                    if vids.count() > 0:
+                        for i in range(vids.count()):
+                            src = vids.nth(i).get_attribute("src")
+                            if not src and vids.nth(i).locator("source").count() > 0:
+                                src = vids.nth(i).locator("source").first.get_attribute("src")
+                            if src and (src.startswith("blob:") or src.startswith("http") or src.startswith("data:")):
+                                video_src = src
+                                break
+                    if video_src:
+                        break
+                    time.sleep(3)
+
+                if not video_src:
+                    browser.close()
+                    raise TimeoutError("Timed out waiting 180s for nifty-vid video")
+
+                if video_src.startswith("blob:") or video_src.startswith("data:"):
+                    b64 = page.evaluate("""async (url) => {
+                        const res = await fetch(url);
+                        const buf = await res.arrayBuffer();
+                        let binary = '';
+                        const bytes = new Uint8Array(buf);
+                        const chunk = 0x8000;
+                        for (let i = 0; i < bytes.length; i += chunk) {
+                            binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+                        }
+                        return btoa(binary);
+                    }""", video_src)
+                    video_bytes = base64.b64decode(b64)
+                else:
+                    vr = requests.get(video_src, timeout=60)
+                    vr.raise_for_status()
+                    video_bytes = vr.content
+
+                out_mp4.write_bytes(video_bytes)
+                browser.close()
+
+            if out_mp4.exists() and out_mp4.stat().st_size > 50_000:
+                logger.info(f"[nifty-vid] ✓ Animated hook ready in {time.time() - t_start:.1f}s ({out_mp4.stat().st_size / 1024:.0f} KB)")
+                tmp_img.unlink(missing_ok=True)
+                return True
+            out_mp4.unlink(missing_ok=True)
+            raise ValueError("Downloaded clip was too small")
+        except Exception as e:
+            logger.warning(f"[nifty-vid] Attempt {attempt} failed: {e}")
+            if attempt < max_retries:
+                time.sleep(15)
+
+    tmp_img.unlink(missing_ok=True)
+    logger.warning(f"[nifty-vid] All {max_retries} attempts failed for '{handle}' — falling back to static Scene 0")
+    return False
+
+
 def _build_animated_hook_scene(
     hook_mp4_path: Path,
     title: str,
@@ -682,6 +776,8 @@ def build_video(product: Dict, fmt: Dict, bg_colors: List[tuple], store_base_url
     thumb_path = None
 
     hook_mp4 = ANIMATED_HOOKS_DIR / f"{handle}.mp4"
+    if not hook_mp4.exists() and ANIMATE_HOOK and images:
+        _generate_nifty_hook_live(images[0]["src"], handle, hook_mp4)
     slide_images = images[:4]
     if hook_mp4.exists():
         hook_clip, hook_thumb = _build_animated_hook_scene(
