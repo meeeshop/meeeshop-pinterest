@@ -583,31 +583,39 @@ class StealthPinterestPoster:
                     try:
                         cover_set = False
 
-                        # Sometimes the file input for cover is already in the DOM, sometimes we must click a button first.
-                        # Let's ensure the cover file input is available.
-                        inputs = page.query_selector_all('input[type="file"]')
-                        if len(inputs) < 2:
-                            # Need to click the trigger to reveal it
-                            cover_trigger_selectors = [
-                                '[data-test-id="video-cover-image-upload"]',
-                                'button:has-text("Choose a cover image")',
-                                'button:has-text("Upload cover image")',
-                                '[aria-label="Choose cover image"]',
-                                '[aria-label="Video cover image"]',
-                            ]
+                        # Wait up to 15s for Pinterest to process the video and expose cover upload controls
+                        cover_trigger_selectors = [
+                            '[data-test-id="video-cover-image-upload"]',
+                            'button:has-text("Change cover")',
+                            'button:has-text("Edit cover")',
+                            'button:has-text("Choose a cover image")',
+                            'button:has-text("Upload cover image")',
+                            '[aria-label="Choose cover image"]',
+                            '[aria-label="Video cover image"]',
+                            '[aria-label*="cover" i]',
+                        ]
+                        inputs = []
+                        for _wait in range(15):
+                            inputs = page.query_selector_all('input[type="file"]')
+                            if len(inputs) >= 2:
+                                break
+                            clicked_trigger = False
                             for csel in cover_trigger_selectors:
                                 try:
                                     cel = page.query_selector(csel)
                                     if cel and cel.is_visible():
-                                        cel.click()
-                                        time.sleep(1)
+                                        cel.click(force=True)
+                                        time.sleep(1.5)
                                         logger.info(f"✓ Clicked video cover trigger: {csel}")
+                                        clicked_trigger = True
                                         break
                                 except Exception:
                                     continue
-                            
-                            # Re-fetch inputs after click
-                            inputs = page.query_selector_all('input[type="file"]')
+                            if clicked_trigger:
+                                inputs = page.query_selector_all('input[type="file"]')
+                                if len(inputs) >= 2:
+                                    break
+                            time.sleep(1)
 
                         if len(inputs) > 1:
                             # We have the cover slot! Now get the image to upload

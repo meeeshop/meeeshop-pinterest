@@ -60,6 +60,7 @@ from content_generator import generate_content_package
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    force=True,
 )
 logger = logging.getLogger(__name__)
 
@@ -991,13 +992,6 @@ def run_video_posting() -> None:
         fmt       = random.choice(FORMATS)
         bg_colors = random.sample(SOLID_BG_COLORS, min(6, len(SOLID_BG_COLORS)))
 
-        if DRY_RUN:
-            logger.info("  [DRY RUN] Would build video here — skipped")
-            logger.info("  [DRY RUN] Would post video pin here — skipped")
-            logger.info("  ✓ Dry-run validation passed for this product")
-            posted_count += 1
-            continue
-
         # Build video (generates high-quality composed frames as MP4)
         result = build_video(product, fmt, bg_colors, store_base_url)
         if not result:
@@ -1005,6 +999,11 @@ def run_video_posting() -> None:
             post_failures += 1
             continue
         video_path, thumb_path = result
+
+        if DRY_RUN:
+            logger.info(f"  [DRY RUN] Video rendered to {video_path} — skipping live Pinterest publish")
+            posted_count += 1
+            continue
 
         # Human-paced delay before posting
         pause = random.uniform(5, 12) if idx == 0 else random.uniform(90, 180)
