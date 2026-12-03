@@ -929,12 +929,22 @@
       "board": "Dresses",
       "product_url": "https://us.meeeshop.com/products/hyfve-boned-tie-back-dress",
       "posted_at": "2026-12-03T12:16:24.059565+00:00"
+    },
+    {
+      "product_id": "8740283089067",
+      "product_handle": "risen-full-size-mid-rise-crop-wide-wide-cuffed-jeans-plus-size",
+      "product_title": "Risen Full Size Mid Rise Crop Wide Wide Cuffed Jeans plus Size",
+      "category": "tops",
+      "pin_id": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "board": "Jeans",
+      "product_url": "https://us.meeeshop.com/products/risen-full-size-mid-rise-crop-wide-wide-cuffed-jeans-plus-size",
+      "posted_at": "2026-12-03T12:30:41.863696+00:00"
     }
   ],
   "category_last_used": {
     "dresses": "2026-12-03T12:16:24.059548+00:00",
     "bottoms": "2026-11-27T21:47:51.898562+00:00",
     "general": "2026-11-27T09:33:01.942332+00:00",
-    "tops": "2026-11-26T09:22:54.936017+00:00"
+    "tops": "2026-12-03T12:30:41.863676+00:00"
   }
 }
