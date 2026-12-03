@@ -14665,6 +14665,52 @@
       "template": 0,
       "pin_url": "https://www.pinterest.com/pin/962222276666504958/",
       "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9041687937195,
+      "title": "The Canyon Bleach Denim Jacket - Perfect Holiday Party Layer for Festive Chic",
+      "board": "Ad-only Pins",
+      "timestamp": "2026-12-03T19:04:41.871392",
+      "type": "carousel",
+      "style": "collage",
+      "template": 1,
+      "pin_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9187965468843,
+      "title": "Elegant Floral Ruffle Midi Dress - Perfect for Holiday Parties & Christmas \u2014 MeeeShop",
+      "board": "LE LIS Womens Clothing | us.meeeshop",
+      "timestamp": "2026-12-03T19:05:46.019390",
+      "type": "carousel",
+      "style": "collage",
+      "template": 2,
+      "pin_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": "571657846955",
+      "article_id": "571657846955",
+      "title": "Casual Sunday Brunch Dress Outfits with Denim Jackets and Flats",
+      "board": "Trendy & Timeless Fashion",
+      "timestamp": "2026-12-03T19:07:16.197804",
+      "type": "blog",
+      "style": "hero",
+      "template": 3,
+      "pin_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "blog_url": "https://us.meeeshop.com/blogs/dresses-style-guide/casual-sunday-brunch-dress-outfits-with-denim-jackets-and-flats",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8933199741099,
+      "title": "Women's 100% Cotton Gauze Heidi Top - Festive Puff Sleeve Elegance \u2014 MeeeShop",
+      "board": "Puff Sleeve Tops",
+      "timestamp": "2026-12-03T19:08:20.320545",
+      "type": "carousel",
+      "style": "hero",
+      "template": 4,
+      "pin_url": "https://www.pinterest.com/pin/536891047215882350/?n=1&epik=dj0yJnU9Yk1xTnpKb1hYTnlaV1Z6Wm1GelpXTmpaV1kmcD0xJm49TnBYc2hWbWxqQm10MDdobEZvMXYxZyZ0PUFBQUFBR2o0R1lZ",
+      "source": "stealth_playwright"
     }
   ],
   "board_last_used": {
@@ -14784,18 +14830,20 @@
     "Western Boho Chic USA": "2026-11-28T22:57:30.154864",
     "Date Night Outfits USA": "2026-11-28T22:59:37.068472",
     "Creative Assets": "2026-11-28T23:02:13.389815",
-    "Ad-only Pins": "2026-12-02T14:48:54.284756",
+    "Ad-only Pins": "2026-12-03T19:04:41.871392",
     "Zenana Women's Clothing, Dresses, Tops, Pants": "2026-11-29T23:25:20.009543",
     "Chic & Cozy: Annie Wear Trends": "2026-11-29T23:27:53.151831",
     "Shopify-us-meeeshop.myshopify.com": "2026-12-01T07:57:15.707307",
     "Our Recommended Feminine Styles": "2026-12-01T08:00:28.280534",
     "Rompers, Jumpsuits & Outfit Sets": "2026-12-01T08:02:51.669250",
     "New Trendy Women Apparel, Shoes, Handbags & more": "2026-12-02T14:51:28.370245",
-    "best selling products": "2026-12-02T14:55:50.964476"
+    "best selling products": "2026-12-02T14:55:50.964476",
+    "LE LIS Womens Clothing | us.meeeshop": "2026-12-03T19:05:46.019390",
+    "Puff Sleeve Tops": "2026-12-03T19:08:20.320545"
   },
   "daily_count": 4,
-  "last_post_time": "2026-12-02T14:55:50.964476",
+  "last_post_time": "2026-12-03T19:08:20.320545",
   "board_rotation_cursor": 0,
-  "last_image_style": "collage",
-  "last_template_index": 0
+  "last_image_style": "hero",
+  "last_template_index": 4
 }
