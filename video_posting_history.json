@@ -1029,12 +1029,23 @@
       "board": "Jeans",
       "product_url": "https://us.meeeshop.com/products/judy-blue-full-size-high-waist-distressed-wide-leg-jeans",
       "posted_at": "2026-12-04T01:51:48.153390+00:00"
+    },
+    {
+      "product_id": "8782620557483",
+      "product_handle": "retrolicious-fish-a-line-skirt",
+      "product_title": "Retrolicious Fish A-line Skirt",
+      "category": "skirts",
+      "pin_id": "https://www.pinterest.com/pin/962222276666575179/",
+      "board": "Skirts",
+      "product_url": "https://us.meeeshop.com/products/retrolicious-fish-a-line-skirt",
+      "posted_at": "2026-12-04T21:20:58.273398+00:00"
     }
   ],
   "category_last_used": {
     "dresses": "2026-12-02T22:31:09.391992+00:00",
     "bottoms": "2026-12-04T01:51:48.153377+00:00",
     "general": "2026-11-27T09:33:01.942332+00:00",
-    "tops": "2026-12-03T15:28:03.680391+00:00"
+    "tops": "2026-12-03T15:28:03.680391+00:00",
+    "skirts": "2026-12-04T21:20:58.273376+00:00"
   }
 }
