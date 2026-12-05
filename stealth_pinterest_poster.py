@@ -1135,16 +1135,19 @@ class StealthPinterestPoster:
                         except Exception:
                             continue
 
-                # If still not found with search, clear search and grab first available board row
+                # If still not found with search, clear search and grab first available actual board row
+                # IMPORTANT: Never match arbitrary div[role="button"] outside the board picker, which can click nav links (e.g. Business Manager)
                 if not found_row:
                     logger.warning(f"Board '{search_term}' not found in search results. Clearing search for fallback...")
                     if search_input:
                         search_input.fill("")
                         time.sleep(1.5)
-                    fallback_rows = page.query_selector_all('[data-test-id="board-row"], div[role="listitem"], div[role="button"]')
+                    fallback_rows = page.query_selector_all('[data-test-id="board-row"], [data-test-id*="board-dropdown"] div[role="listitem"], div[role="menu"] [data-test-id="board-row"]')
                     for r in fallback_rows:
-                        if r.is_visible() and "create board" not in (r.inner_text() or "").lower():
+                        txt = (r.inner_text() or "").strip().lower()
+                        if r.is_visible() and txt and "create board" not in txt and "ad-only" not in txt:
                             found_row = r
+                            logger.info(f"🎯 Fallback selected valid board row: '{txt.splitlines()[0][:40]}'")
                             break
 
                 if found_row:

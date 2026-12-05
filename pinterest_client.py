@@ -388,11 +388,21 @@ class PinterestClient:
 
                 page += 1
                 for board in boards:
+                    b_name = board.get('name') or ''
+                    b_privacy = (board.get('privacy') or 'public').lower()
+                    is_ads_only = bool(board.get('is_ads_only'))
+                    is_archived = board.get('archived_by_me_at') is not None
+                    # Skip hidden Ad-only, secret/protected, or archived boards that cannot receive organic pins
+                    if is_ads_only or b_privacy != 'public' or is_archived or 'ad-only' in b_name.lower() or 'ads only' in b_name.lower():
+                        logger.debug(f"Skipping non-organic board: {b_name!r} (privacy={b_privacy}, ads_only={is_ads_only}, archived={is_archived})")
+                        continue
                     board_info = {
                         'id': board.get('id') or board.get('board_id'),
-                        'name': board.get('name'),
+                        'name': b_name,
                         'url': board.get('url'),
                         'pin_count': board.get('pin_count', 0) if board.get('pin_count') is not None else 0,
+                        'privacy': b_privacy,
+                        'is_ads_only': is_ads_only,
                     }
                     board_list.append(board_info)
                     logger.debug(f"Board: {board_info['name']} (ID: {board_info['id']})")
