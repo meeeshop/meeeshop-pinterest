@@ -14722,6 +14722,50 @@
       "template": 5,
       "pin_url": "https://www.pinterest.com/pin/962222276666582519/",
       "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8988062318763,
+      "title": "Retrolicious Floral Vintage Dress - Holiday Party & Christmas Must-Have \u2014 MeeeShop",
+      "board": "Rompers, Jumpsuits &...",
+      "timestamp": "2026-12-05T23:27:39.669634",
+      "type": "carousel",
+      "style": "clean",
+      "template": 6,
+      "pin_url": "https://www.pinterest.com/pin/962222276666606301/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8941772406955,
+      "title": "Round Woven Straw Handbag with Rattan Cutout Handle - Holiday Party Essential",
+      "board": "Wardrobe Goals",
+      "timestamp": "2026-12-05T23:28:49.845305",
+      "type": "carousel",
+      "style": "collage",
+      "template": 0,
+      "pin_url": "https://www.pinterest.com/pin/962222276666606336/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9240357077163,
+      "title": "Emory Park Lucia Top: Holiday Party Ready Chic Blouse \u2014 MeeeShop",
+      "board": "Effortless Looks",
+      "timestamp": "2026-12-05T23:29:58.020361",
+      "type": "carousel",
+      "style": "collage",
+      "template": 1,
+      "pin_url": "https://www.pinterest.com/pin/962222276666606356/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9252406296747,
+      "title": "Juliana Tote Bag and Wristlet Set | MeeeShop US Boutique",
+      "board": "Everyday Style",
+      "timestamp": "2026-12-05T23:31:09.594720",
+      "type": "carousel",
+      "style": "collage",
+      "template": 2,
+      "pin_url": "https://www.pinterest.com/pin/962222276666606394/",
+      "source": "stealth_playwright"
     }
   ],
   "board_last_used": {
@@ -14740,7 +14784,7 @@
     "Must-Have Fashion...": "2026-11-25T01:38:55.424829",
     "Flares Jeans": "2026-10-31T08:17:55.044539",
     "Short Tall dresses": "2026-10-30T17:35:59.565417",
-    "Rompers, Jumpsuits &...": "2026-10-27T21:33:30.490480",
+    "Rompers, Jumpsuits &...": "2026-12-05T23:27:39.669634",
     "Skirts": "2026-10-27T21:34:46.643893",
     "Shirts & Tops": "2026-10-31T00:38:42.314286",
     "Blouses": "2026-11-03T22:35:23.557048",
@@ -14765,9 +14809,9 @@
     "Casual Chic Style": "2026-11-27T10:47:57.354987",
     "Farm clothes": "2026-11-25T21:24:05.268465",
     "Kimchi USA Jeans": "2026-10-29T22:02:05.072004",
-    "Wardrobe Goals": "2026-10-30T21:45:52.284056",
+    "Wardrobe Goals": "2026-12-05T23:28:49.845305",
     "Nylon backpack": "2026-10-31T16:41:22.494270",
-    "Everyday Style": "2026-10-31T08:16:50.023538",
+    "Everyday Style": "2026-12-05T23:31:09.594720",
     "Fashion Models": "2026-11-01T08:58:55.714935",
     "My Shop #1737732113": "2026-11-01T17:30:56.581140",
     "Shop For Holidays": "2026-11-01T21:26:44.134524",
@@ -14779,7 +14823,7 @@
     "Zenana Women's...": "2026-12-05T04:47:22.647940",
     "Thanks giving Outfits": "2026-11-02T09:07:53.628765",
     "Weekend to Workwear": "2026-11-26T21:10:17.091510",
-    "Effortless Looks": "2026-10-29T00:46:59.983697",
+    "Effortless Looks": "2026-12-05T23:29:58.020361",
     "Vamp Romantic Styles": "2026-11-01T09:00:14.729773",
     "BFCM Deals": "2026-11-01T21:27:51.158681",
     "Poetcore Aesthetics": "2026-11-01T00:07:50.969712",
@@ -14852,9 +14896,9 @@
     "LE LIS Womens Clothing | us.meeeshop": "2026-12-03T19:05:46.019390",
     "Puff Sleeve Tops": "2026-12-03T19:08:20.320545"
   },
-  "daily_count": 0,
-  "last_post_time": "2026-12-03T19:08:20.320545",
+  "daily_count": 4,
+  "last_post_time": "2026-12-05T23:31:09.594720",
   "board_rotation_cursor": 0,
-  "last_image_style": "hero",
-  "last_template_index": 5
+  "last_image_style": "collage",
+  "last_template_index": 2
 }
