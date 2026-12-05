@@ -1049,13 +1049,23 @@
       "board": "Dresses",
       "product_url": "https://us.meeeshop.com/products/umgee-mix-bold-floral-tiered-midi-dress",
       "posted_at": "2026-12-05T09:00:17.730399+00:00"
+    },
+    {
+      "product_id": "8740258414763",
+      "product_handle": "hyfve-collared-v-neck-top",
+      "product_title": "Hyfve Collared V-neck Top",
+      "category": "tops",
+      "pin_id": "https://www.pinterest.com/pin/962222276666603414/",
+      "board": "Shirts & Tops",
+      "product_url": "https://us.meeeshop.com/products/hyfve-collared-v-neck-top",
+      "posted_at": "2026-12-05T21:06:09.415976+00:00"
     }
   ],
   "category_last_used": {
     "dresses": "2026-12-05T09:00:17.730380+00:00",
     "bottoms": "2026-12-04T01:51:48.153377+00:00",
     "general": "2026-11-27T09:33:01.942332+00:00",
-    "tops": "2026-12-03T15:28:03.680391+00:00",
+    "tops": "2026-12-05T21:06:09.415960+00:00",
     "skirts": "2026-12-04T21:20:58.273376+00:00"
   }
 }
