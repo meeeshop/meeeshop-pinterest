@@ -593,6 +593,23 @@ def get_candidate_boards_for_product(
                 if b not in candidates:
                     candidates.append(b)
 
+    NON_ORGANIC_BOARD_TERMS = (
+        "ad-only", "ads only", "my shop", "all pins", "social", "blogs",
+        "_products", "product pins", "quick saves", "shop responsibly",
+    )
+
+    def _is_organic_board(b_dict: Dict) -> bool:
+        b_name_l = (b_dict.get("name") or "").lower()
+        if not b_name_l:
+            return False
+        if b_dict.get("is_ads_only"):
+            return False
+        if b_dict.get("privacy") and str(b_dict.get("privacy")).lower() != "public":
+            return False
+        if b_dict.get("archived_by_me_at") is not None:
+            return False
+        return not any(term in b_name_l for term in NON_ORGANIC_BOARD_TERMS)
+
     # 2. Dynamic Live Board Keyword Matcher (discovers newly created & empty Pinterest boards!)
     if live_boards:
         keywords = [
@@ -608,13 +625,11 @@ def get_candidate_boards_for_product(
         ]
         matching_kws = [kw for kw in keywords if kw in search_text]
         for b_dict in live_boards:
+            if not _is_organic_board(b_dict):
+                continue
             b_name = b_dict.get("name", "")
             b_name_lower = b_name.lower()
             if any(kw in b_name_lower for kw in matching_kws):
-                if b_name not in candidates:
-                    candidates.append(b_name)
-            # Also surface any genuinely empty board (pin_count == 0) that isn't an admin board
-            elif b_dict.get("pin_count") == 0 and not any(x in b_name_lower for x in ("my shop", "all pins", "social", "blogs")):
                 if b_name not in candidates:
                     candidates.append(b_name)
 
@@ -685,6 +700,17 @@ def select_best_lru_board(
         live_boards = [
             {"name": b, "id": f"mock_{i}"} for i, b in enumerate(MEEESHOP_BOARDS)
         ]
+
+    # Always filter out Ad-only, secret/protected, archived, and admin boards
+    organic_live_boards = [
+        b for b in live_boards
+        if not b.get("is_ads_only")
+        and (not b.get("privacy") or str(b.get("privacy")).lower() == "public")
+        and b.get("archived_by_me_at") is None
+        and not any(t in (b.get("name") or "").lower() for t in ("ad-only", "ads only", "my shop", "all pins", "social", "blogs", "_products", "quick saves"))
+    ]
+    if organic_live_boards:
+        live_boards = organic_live_boards
 
     candidates = get_candidate_boards_for_product(
         product_title, product_type, prioritize_old_boards=prioritize_old_boards, live_boards=live_boards
