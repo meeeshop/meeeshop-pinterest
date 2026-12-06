@@ -14766,6 +14766,50 @@
       "template": 2,
       "pin_url": "https://www.pinterest.com/pin/962222276666606394/",
       "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9041690624171,
+      "title": "Led Zeppelin Inglewood Sunkissed Gray Tee - Holiday Party Must-Have \u2014 MeeeShop",
+      "board": "Shop For Holidays",
+      "timestamp": "2026-12-06T23:38:00.080686",
+      "type": "carousel",
+      "style": "hero",
+      "template": 3,
+      "pin_url": "https://www.pinterest.com/pin/962222276666636727/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8936272461995,
+      "title": "Downeast Academy Cable Crew: Cozy Holiday Cardigan for Christmas Parties \u2014 MeeeShop",
+      "board": "Womens Cardigans",
+      "timestamp": "2026-12-06T23:39:08.946710",
+      "type": "carousel",
+      "style": "hero",
+      "template": 4,
+      "pin_url": "https://www.pinterest.com/pin/962222276666636765/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8879306899627,
+      "title": "Boxy Pocket Tee: Cozy Weekend Slub for Holiday Parties \u2014 MeeeShop",
+      "board": "BFCM Deals",
+      "timestamp": "2026-12-06T23:40:18.782597",
+      "type": "carousel",
+      "style": "hero",
+      "template": 5,
+      "pin_url": "https://www.pinterest.com/pin/962222276666636796/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9187965567147,
+      "title": "Two Piece Shorts Set - Festive Holiday Party Outfit \ud83c\udf89 \u2014 MeeeShop",
+      "board": "Spicing Outfits",
+      "timestamp": "2026-12-06T23:41:25.876744",
+      "type": "carousel",
+      "style": "clean",
+      "template": 6,
+      "pin_url": "https://www.pinterest.com/pin/962222276666636832/",
+      "source": "stealth_playwright"
     }
   ],
   "board_last_used": {
@@ -14814,7 +14858,7 @@
     "Everyday Style": "2026-12-05T23:31:09.594720",
     "Fashion Models": "2026-11-01T08:58:55.714935",
     "My Shop #1737732113": "2026-11-01T17:30:56.581140",
-    "Shop For Holidays": "2026-11-01T21:26:44.134524",
+    "Shop For Holidays": "2026-12-06T23:38:00.080686",
     "New": "2026-11-27T10:44:05.754077",
     "American Bazi": "2026-11-27T03:39:49.306370",
     "Cool & Casual Styles": "2026-11-04T22:53:58.695377",
@@ -14825,7 +14869,7 @@
     "Weekend to Workwear": "2026-11-26T21:10:17.091510",
     "Effortless Looks": "2026-12-05T23:29:58.020361",
     "Vamp Romantic Styles": "2026-11-01T09:00:14.729773",
-    "BFCM Deals": "2026-11-01T21:27:51.158681",
+    "BFCM Deals": "2026-12-06T23:40:18.782597",
     "Poetcore Aesthetics": "2026-11-01T00:07:50.969712",
     "Emory Park Clothing": "2026-11-03T02:56:56.267243",
     "new products": "2026-11-27T10:45:23.380042",
@@ -14864,7 +14908,7 @@
     "Sweaters & Sweater...": "2026-11-25T21:22:55.768331",
     "Boat Shoes": "2026-10-14T07:23:47.693796",
     "Sweaters for women": "2026-10-17T19:45:17.614135",
-    "Womens Cardigans": "2026-10-08T22:25:57.755958",
+    "Womens Cardigans": "2026-12-06T23:39:08.946710",
     "comfy fall outfits": "2026-10-16T15:55:36.192546",
     "Ankle Strap Flats": "2026-09-01T07:39:15.343019",
     "Relaxed Yet Trendy...": "2026-10-12T20:43:44.442679",
@@ -14894,11 +14938,12 @@
     "New Trendy Women Apparel, Shoes, Handbags & more": "2026-12-02T14:51:28.370245",
     "best selling products": "2026-12-02T14:55:50.964476",
     "LE LIS Womens Clothing | us.meeeshop": "2026-12-03T19:05:46.019390",
-    "Puff Sleeve Tops": "2026-12-03T19:08:20.320545"
+    "Puff Sleeve Tops": "2026-12-03T19:08:20.320545",
+    "Spicing Outfits": "2026-12-06T23:41:25.876744"
   },
   "daily_count": 4,
-  "last_post_time": "2026-12-05T23:31:09.594720",
+  "last_post_time": "2026-12-06T23:41:25.876744",
   "board_rotation_cursor": 0,
-  "last_image_style": "collage",
-  "last_template_index": 2
+  "last_image_style": "clean",
+  "last_template_index": 6
 }
