@@ -6799,8 +6799,48 @@
           "role": "ELEGANT LAYER"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-06T03:44:24.453376+00:00",
+      "formula_id": "date_night",
+      "formula_title": "Date Night Outfit Formula",
+      "pin_url": "https://www.pinterest.com/pin/962222276666610478/",
+      "pin_id": "962222276666610478",
+      "board": "Cocktail Dresses",
+      "title": "Date Night Outfit Formula | Chic Midi Dress & Accessories | MeeeShop",
+      "tagged_products_count": 4,
+      "outfit_items": [
+        {
+          "id": "8772508221611",
+          "variant_id": "46998988390571",
+          "title": "Umgee Mix Bold Floral Tiered Midi Dress",
+          "price": "119.99",
+          "role": "THE DRESS"
+        },
+        {
+          "id": "8786744311979",
+          "variant_id": "47121536778411",
+          "title": "Macrame Tassel Clutch",
+          "price": "74.99",
+          "role": "THE BAG"
+        },
+        {
+          "id": "9073872044203",
+          "variant_id": "48110997209259",
+          "title": "Alice Boots Brown",
+          "price": "259.99",
+          "role": "THE SHOES"
+        },
+        {
+          "id": "8782689861803",
+          "variant_id": "47103631753387",
+          "title": "Buki Power Vee 'sweater' Sweatshirt - Wine",
+          "price": "164.99",
+          "role": "THE LAYER"
+        }
+      ]
     }
   ],
-  "last_run": "2026-12-05T21:48:52.605680+00:00",
-  "last_template_index": 6
+  "last_run": "2026-12-06T03:44:24.453394+00:00",
+  "last_template_index": 0
 }
