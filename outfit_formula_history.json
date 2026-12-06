@@ -6839,8 +6839,48 @@
           "role": "THE LAYER"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-06T21:42:59.831127+00:00",
+      "formula_id": "date_night",
+      "formula_title": "Date Night Outfit Formula",
+      "pin_url": "https://www.pinterest.com/pin/962222276666634154/",
+      "pin_id": "962222276666634154",
+      "board": "Cocktail Dresses",
+      "title": "Date Night Outfit Formula | Chic Midi Dress & Accessories | MeeeShop",
+      "tagged_products_count": 4,
+      "outfit_items": [
+        {
+          "id": "8745254322347",
+          "variant_id": "46506740187307",
+          "title": "Flying Tomato Mono Form Sweater Knit Midi Dress",
+          "price": "119.99",
+          "role": "THE DRESS"
+        },
+        {
+          "id": "8786744443051",
+          "variant_id": "47121536909483",
+          "title": "Elle Convertible Plush Top Handle Crossbody",
+          "price": "74.99",
+          "role": "THE BAG"
+        },
+        {
+          "id": "9073872076971",
+          "variant_id": "48110997405867",
+          "title": "Alma Booties Black",
+          "price": "209.99",
+          "role": "THE SHOES"
+        },
+        {
+          "id": "8740258611371",
+          "variant_id": "46478481719467",
+          "title": "Hyfve Rolled Sleeve Button-up Top",
+          "price": "79.99",
+          "role": "THE LAYER"
+        }
+      ]
     }
   ],
-  "last_run": "2026-12-06T03:44:24.453394+00:00",
-  "last_template_index": 0
+  "last_run": "2026-12-06T21:42:59.831150+00:00",
+  "last_template_index": 1
 }
