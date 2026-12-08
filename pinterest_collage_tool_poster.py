@@ -419,6 +419,7 @@ def run_native_collage_workflow(
 
     from pinterest_outfit_formula import (
         OUTFIT_FORMULAS,
+        get_active_formula_keys_for_date,
         ShopifyClient,
         OutfitCatalog,
         load_history,
@@ -438,7 +439,7 @@ def run_native_collage_workflow(
 
     history = load_history()
     recent_ids = get_recently_used_ids(history, days=5)
-    all_formula_keys = list(OUTFIT_FORMULAS.keys())
+    all_formula_keys = get_active_formula_keys_for_date()
 
     poster = PinterestCollagePoster(headless=True)
     success_count = 0
