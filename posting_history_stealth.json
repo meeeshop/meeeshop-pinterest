@@ -14810,6 +14810,52 @@
       "template": 6,
       "pin_url": "https://www.pinterest.com/pin/962222276666636832/",
       "source": "stealth_playwright"
+    },
+    {
+      "product_id": "571509899435",
+      "article_id": "571509899435",
+      "title": "How to Style Faux Leather Pants for Daytime Wear Without Overdoing It",
+      "board": "Trendy & Timeless Fashion",
+      "timestamp": "2026-12-08T05:48:55.939970",
+      "type": "blog",
+      "style": "collage",
+      "template": 0,
+      "pin_url": "https://www.pinterest.com/pin/962222276666672438/",
+      "blog_url": "https://us.meeeshop.com/blogs/womens-pants-style-guide/how-to-style-faux-leather-pants-for-daytime-wear-without-overdoing-it",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8976562061483,
+      "title": "Perfect Puffy Large Quilted Bag - Trendy Holiday Party & Christmas Companion",
+      "board": "Nylon backpack",
+      "timestamp": "2026-12-08T05:50:07.917596",
+      "type": "carousel",
+      "style": "collage",
+      "template": 1,
+      "pin_url": "https://www.pinterest.com/pin/962222276666672465/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9138372477099,
+      "title": "Ultra High Rise Crop Wide Jeans - Festive Holiday Party Ready! \u2014 MeeeShop",
+      "board": "\"Fresh Finds: New...",
+      "timestamp": "2026-12-08T05:51:26.988249",
+      "type": "carousel",
+      "style": "collage",
+      "template": 2,
+      "pin_url": "https://www.pinterest.com/pin/962222276666672496/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8970884350123,
+      "title": "Emory Park Farrah Top - Chic Holiday Party Essential \u2014 MeeeShop",
+      "board": "Late Summer to Fall Teacher Style",
+      "timestamp": "2026-12-08T05:54:13.412324",
+      "type": "video",
+      "style": "hero",
+      "template": 3,
+      "pin_url": "https://www.pinterest.com/pin/962222276666672581/",
+      "source": "stealth_playwright"
     }
   ],
   "board_last_used": {
@@ -14854,7 +14900,7 @@
     "Farm clothes": "2026-11-25T21:24:05.268465",
     "Kimchi USA Jeans": "2026-10-29T22:02:05.072004",
     "Wardrobe Goals": "2026-12-05T23:28:49.845305",
-    "Nylon backpack": "2026-10-31T16:41:22.494270",
+    "Nylon backpack": "2026-12-08T05:50:07.917596",
     "Everyday Style": "2026-12-05T23:31:09.594720",
     "Fashion Models": "2026-11-01T08:58:55.714935",
     "My Shop #1737732113": "2026-11-01T17:30:56.581140",
@@ -14882,7 +14928,7 @@
     "LE LIS Womens Clothi...": "2026-11-05T01:28:55.851931",
     "New Trendy Woman...": "2026-11-03T00:09:21.657391",
     "Outfit Ideas": "2026-11-03T02:55:47.447190",
-    "Late Summer to Fall Teacher Style": "2026-10-30T21:44:49.302680",
+    "Late Summer to Fall Teacher Style": "2026-12-08T05:54:13.412324",
     "Ootd #ootd": "2026-11-03T09:16:26.592430",
     "Style Ideas": "2026-11-03T09:17:35.115362",
     "Mustard Seed Clothing": "2026-11-10T19:35:45.359758",
@@ -14939,11 +14985,12 @@
     "best selling products": "2026-12-02T14:55:50.964476",
     "LE LIS Womens Clothing | us.meeeshop": "2026-12-03T19:05:46.019390",
     "Puff Sleeve Tops": "2026-12-03T19:08:20.320545",
-    "Spicing Outfits": "2026-12-06T23:41:25.876744"
+    "Spicing Outfits": "2026-12-06T23:41:25.876744",
+    "\"Fresh Finds: New...": "2026-12-08T05:51:26.988249"
   },
   "daily_count": 4,
-  "last_post_time": "2026-12-06T23:41:25.876744",
+  "last_post_time": "2026-12-08T05:54:13.412324",
   "board_rotation_cursor": 0,
-  "last_image_style": "clean",
-  "last_template_index": 6
+  "last_image_style": "hero",
+  "last_template_index": 3
 }
