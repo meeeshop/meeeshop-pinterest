@@ -164,7 +164,9 @@ def draw_rounded_card(draw: ImageDraw.Draw, rect: tuple, radius: int, fill: tupl
     draw.rounded_rectangle([x0, y0, x1, y1], radius=radius, fill=fill, outline=outline, width=width)
 
 
-# ── Outfit Formula Presets ────────────────────────────────────────────────────
+# ── Outfit Formula Presets (Year-Round USA Monthly Events & Seasons) ──────────
+# Each preset defines `active_windows`: list of (start_month, start_day, end_month, end_day).
+# Expired holiday formulas (e.g. Thanksgiving after Nov 26) are automatically excluded.
 
 OUTFIT_FORMULAS = {
     "casual_fall": {
@@ -172,6 +174,8 @@ OUTFIT_FORMULAS = {
         "title": "Casual Fall Weekend Outfit Inspo",
         "subtitle": "HOW TO STYLE FLARE JEANS & A COZY KNIT",
         "collection_handle": "flare-jeans",
+        "active_windows": [(9, 1, 11, 26)],
+        "is_seasonal_event": True,
         "slots": [
             {"category": "tops", "role_label": "THE TOP", "preference": ["sweater", "knit", "cardigan", "graphic", "tee", "top"]},
             {"category": "bags", "role_label": "THE BAG", "preference": ["crossbody", "sling", "shoulder", "bag"]},
@@ -185,8 +189,10 @@ OUTFIT_FORMULAS = {
     "how_to_style_flare_jeans": {
         "id": "how_to_style_flare_jeans",
         "title": "How to Style Flare Jeans: Outfit Formula",
-        "subtitle": "EFFORTLESS WESTERN CHIC FOR FALL & WEEKENDS",
+        "subtitle": "EFFORTLESS WESTERN CHIC & EVERYDAY DENIM",
         "collection_handle": "flare-jeans",
+        "active_windows": [(1, 1, 12, 31)],
+        "is_seasonal_event": False,
         "slots": [
             {"category": "tops", "role_label": "THE TOP", "preference": ["western", "graphic", "tee", "blouse", "sweater", "tank"]},
             {"category": "bags", "role_label": "THE BAG", "preference": ["canteen", "crossbody", "tote", "handbag", "sling"]},
@@ -195,13 +201,15 @@ OUTFIT_FORMULAS = {
         ],
         "board_name": "Kancan USA Jeans",
         "fallback_boards": ["Style Ideas", "Casual Outfits", "New Trendy Women Apparel, Shoes, Handbags & more"],
-        "seo_keywords": ["how to style flare jeans", "high rise flare jeans outfit", "western graphic tee outfit", "casual boutique look", "flare denim styling guide", "fall outfit ideas 2026"],
+        "seo_keywords": ["how to style flare jeans", "high rise flare jeans outfit", "western graphic tee outfit", "casual boutique look", "flare denim styling guide", "outfit ideas 2026"],
     },
     "everyday_chic": {
         "id": "everyday_chic",
         "title": "Everyday Chic Outfit Formula",
         "subtitle": "MINIMALIST STREET STYLE & BOUTIQUE BASICS",
         "collection_handle": "womens-tops",
+        "active_windows": [(1, 1, 12, 31)],
+        "is_seasonal_event": False,
         "slots": [
             {"category": "tops", "role_label": "THE TOP", "preference": ["blouse", "tie front", "shirt", "top", "cami"]},
             {"category": "bags", "role_label": "THE BAG", "preference": ["shoulder", "crossbody", "tote", "bag"]},
@@ -217,6 +225,8 @@ OUTFIT_FORMULAS = {
         "title": "Date Night Outfit Formula",
         "subtitle": "ELEGANT DRESS & ACCESSORY STYLING INSPIRATION",
         "collection_handle": "womens-dresses",
+        "active_windows": [(1, 1, 12, 31)],
+        "is_seasonal_event": False,
         "slots": [
             {"category": "dresses", "role_label": "THE DRESS", "preference": ["tie-back", "boned", "midi", "cocktail", "maxi", "dress"]},
             {"category": "bags", "role_label": "THE BAG", "preference": ["shoulder", "crossbody", "clutch", "bag"]},
@@ -225,13 +235,15 @@ OUTFIT_FORMULAS = {
         ],
         "board_name": "Cocktail Dresses",
         "fallback_boards": ["Style Ideas", "Luxe Clothing", "Trendy Backpacks"],
-        "seo_keywords": ["date night outfit formula", "how to style a midi dress", "fall date night look", "chic boutique dresses", "evening outfit inspo", "cocktail dress styling"],
+        "seo_keywords": ["date night outfit formula", "how to style a midi dress", "date night look", "chic boutique dresses", "evening outfit inspo", "cocktail dress styling"],
     },
     "cozy_sweater_weather": {
         "id": "cozy_sweater_weather",
         "title": "Cozy Fall Layers Outfit Formula",
         "subtitle": "HOW TO STYLE KNIT SWEATERS WITH RELAXED DENIM",
         "collection_handle": "womens-sweaters",
+        "active_windows": [(9, 15, 11, 26)],
+        "is_seasonal_event": True,
         "slots": [
             {"category": "tops", "role_label": "THE KNIT", "preference": ["sweater", "knit", "pullover", "cardigan"]},
             {"category": "bags", "role_label": "THE TOTE", "preference": ["tote", "backpack", "shoulder", "crossbody"]},
@@ -242,26 +254,64 @@ OUTFIT_FORMULAS = {
         "fallback_boards": ["Style Ideas", "Casual Outfits", "Kancan USA Jeans"],
         "seo_keywords": ["sweater weather outfit", "cozy fall layers", "how to style knitwear", "relaxed wide leg denim", "autumn capsule wardrobe", "aesthetic fall outfit formula"],
     },
+    "fall_festival": {
+        "id": "fall_festival",
+        "title": "Fall Festival & Pumpkin Patch Outfit",
+        "subtitle": "WESTERN LAYERS, DENIM & ANKLE BOOTIES",
+        "collection_handle": "womens-sweaters",
+        "active_windows": [(9, 15, 10, 31)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "tops", "role_label": "THE LAYER", "preference": ["cardigan", "shacket", "sweater", "western", "tee"]},
+            {"category": "jeans", "role_label": "THE DENIM", "preference": ["flare", "bootcut", "high rise", "jean"]},
+            {"category": "bags", "role_label": "THE BAG", "preference": ["crossbody", "tote", "bag"]},
+            {"category": "shoes", "role_label": "THE BOOTS", "preference": ["bootie", "boot", "western"]},
+        ],
+        "board_name": "Fall outfits",
+        "fallback_boards": ["Casual Outfits", "Kancan USA Jeans"],
+        "seo_keywords": ["fall festival outfit", "pumpkin patch outfit ideas", "autumn weekend look", "western fall outfits women"],
+    },
     "thanksgiving_chic": {
         "id": "thanksgiving_chic",
         "title": "Thanksgiving Outfit Formula",
         "subtitle": "EFFORTLESS & COMFORTABLE FAMILY DINNER STYLING",
         "collection_handle": "womens-sweaters",
+        "active_windows": [(11, 1, 11, 26)],
+        "is_seasonal_event": True,
         "slots": [
             {"category": "tops", "role_label": "THE COZY TOP", "preference": ["sweater", "knit", "cardigan", "blouse", "top"]},
             {"category": "jeans", "role_label": "STRETCH DENIM", "preference": ["flare", "wide leg", "kancan", "stretch", "jean"]},
             {"category": "bags", "role_label": "THE SHOULDER BAG", "preference": ["shoulder", "crossbody", "tote", "bag"]},
             {"category": "shoes", "role_label": "ANKLE BOOTIES", "preference": ["bootie", "boot", "flat", "shoe"]},
         ],
-        "board_name": "Casual Outfits",
-        "fallback_boards": ["Sweaters", "Kancan USA Jeans", "Style Ideas"],
-        "seo_keywords": ["thanksgiving outfit formula", "casual thanksgiving outfit", "what to wear to thanksgiving dinner", "comfortable fall outfit", "fall boutique fashion 2026"],
+        "board_name": "Thanks giving Outfits",
+        "fallback_boards": ["Casual Outfits", "Sweaters", "Style Ideas"],
+        "seo_keywords": ["thanksgiving outfit formula", "casual thanksgiving outfit", "what to wear to thanksgiving dinner", "comfortable fall outfit", "fall boutique fashion"],
+    },
+    "christmas_chic": {
+        "id": "christmas_chic",
+        "title": "Christmas Outfit Formula",
+        "subtitle": "COZY & CHIC CHRISTMAS EVE DINNER STYLING",
+        "collection_handle": "womens-dresses",
+        "active_windows": [(11, 27, 12, 25)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "dresses", "role_label": "FESTIVE DRESS", "preference": ["velvet", "midi", "red", "emerald", "cocktail", "dress"]},
+            {"category": "tops", "role_label": "COZY KNIT", "preference": ["cardigan", "sweater", "blazer", "wrap", "knit"]},
+            {"category": "bags", "role_label": "HOLIDAY BAG", "preference": ["clutch", "shoulder", "crossbody", "bag"]},
+            {"category": "shoes", "role_label": "PARTY FOOTWEAR", "preference": ["heel", "slingback", "bootie", "boot"]},
+        ],
+        "board_name": "Shop For Holidays",
+        "fallback_boards": ["Festive Styles", "Cocktail Dresses", "Winter Outfits"],
+        "seo_keywords": ["christmas outfit ideas women", "christmas eve dinner dress", "festive holiday outfit formula", "what to wear christmas 2026", "winter boutique fashion"],
     },
     "holiday_glam": {
         "id": "holiday_glam",
         "title": "Holiday Party Outfit Formula",
         "subtitle": "CHIC DRESS & ACCESSORIES FOR EVENING GATHERINGS",
         "collection_handle": "womens-dresses",
+        "active_windows": [(11, 27, 12, 31)],
+        "is_seasonal_event": True,
         "slots": [
             {"category": "dresses", "role_label": "THE STATEMENT DRESS", "preference": ["cocktail", "midi", "velvet", "tie-back", "dress"]},
             {"category": "bags", "role_label": "EVENING BAG", "preference": ["clutch", "shoulder", "crossbody", "bag"]},
@@ -269,25 +319,247 @@ OUTFIT_FORMULAS = {
             {"category": "tops", "role_label": "ELEGANT LAYER", "preference": ["blazer", "cardigan", "wrap", "jacket", "top"]},
         ],
         "board_name": "Cocktail Dresses",
-        "fallback_boards": ["Style Ideas", "Luxe Clothing", "Festive Styles"],
+        "fallback_boards": ["Festive Styles", "Shop For Holidays", "Luxe Clothing"],
         "seo_keywords": ["holiday party outfit formula", "winter cocktail dresses", "christmas party outfit ideas", "evening dresses 2026", "chic holiday party look"],
+    },
+    "nye_glam": {
+        "id": "nye_glam",
+        "title": "New Year's Eve Outfit Formula",
+        "subtitle": "GLAM PARTY DRESSES & STATEMENT HEELS FOR NYE",
+        "collection_handle": "womens-dresses",
+        "active_windows": [(12, 10, 12, 31)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "dresses", "role_label": "NYE DRESS", "preference": ["cocktail", "velvet", "sequin", "mini", "midi", "boned", "dress"]},
+            {"category": "bags", "role_label": "CLUTCH BAG", "preference": ["clutch", "chain", "shoulder", "crossbody", "bag"]},
+            {"category": "shoes", "role_label": "STATEMENT HEELS", "preference": ["heel", "slingback", "pump", "boot"]},
+            {"category": "tops", "role_label": "EVENING LAYER", "preference": ["blazer", "jacket", "cardigan", "wrap"]},
+        ],
+        "board_name": "Dressy Outfits",
+        "fallback_boards": ["Cocktail Dresses", "Luxe Clothing", "Festive Styles"],
+        "seo_keywords": ["new years eve outfit ideas", "nye party dress 2026", "new years eve cocktail outfit", "glam evening dress formula"],
     },
     "winter_warmth": {
         "id": "winter_warmth",
         "title": "Winter Layering Outfit Formula",
         "subtitle": "HOW TO LAYER WARM KNITS, DENIM & CHIC BOOTIES",
         "collection_handle": "womens-outerwear",
+        "active_windows": [(12, 1, 2, 28)],
+        "is_seasonal_event": True,
         "slots": [
             {"category": "tops", "role_label": "WARM KNIT", "preference": ["sweater", "turtleneck", "pullover", "cardigan", "top"]},
             {"category": "jeans", "role_label": "WINTER DENIM", "preference": ["flare", "wide leg", "straight", "jean"]},
             {"category": "bags", "role_label": "EVERYDAY TOTE", "preference": ["tote", "crossbody", "backpack", "bag"]},
             {"category": "shoes", "role_label": "WINTER BOOTS", "preference": ["boot", "bootie", "leather", "shoe"]},
         ],
-        "board_name": "Sweaters",
-        "fallback_boards": ["Outerwear", "Casual Outfits", "Style Ideas"],
+        "board_name": "Winter Outfits",
+        "fallback_boards": ["Sweaters", "Outerwear", "Style Ideas"],
         "seo_keywords": ["winter outfit formula", "winter layers outfit ideas", "how to style winter knitwear", "cold weather casual fashion", "winter boutique outfits"],
-    }
+    },
+    "new_year_capsule": {
+        "id": "new_year_capsule",
+        "title": "New Year Wardrobe Outfit Formula",
+        "subtitle": "CHIC WINTER STAPLES & TIMELESS CAPSULE LOOKS",
+        "collection_handle": "womens-tops",
+        "active_windows": [(1, 1, 1, 31)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "tops", "role_label": "CAPSULE KNIT", "preference": ["sweater", "cardigan", "blouse", "top"]},
+            {"category": "jeans", "role_label": "SIGNATURE DENIM", "preference": ["straight", "wide leg", "flare", "kancan", "jean"]},
+            {"category": "bags", "role_label": "STRUCTURED TOTE", "preference": ["tote", "shoulder", "crossbody", "bag"]},
+            {"category": "shoes", "role_label": "CLASSIC SHOES", "preference": ["bootie", "flat", "slingback", "shoe"]},
+        ],
+        "board_name": "Wardrobe Goals",
+        "fallback_boards": ["Winter Outfits", "Everyday Style", "Style Ideas"],
+        "seo_keywords": ["new year capsule wardrobe", "january outfit ideas women", "minimalist winter outfit formula", "chic boutique staples"],
+    },
+    "valentines_date_night": {
+        "id": "valentines_date_night",
+        "title": "Valentine's Day Outfit Formula",
+        "subtitle": "ROMANTIC DRESSES & CHIC ACCESSORIES FOR DATE NIGHT",
+        "collection_handle": "womens-dresses",
+        "active_windows": [(1, 20, 2, 14)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "dresses", "role_label": "ROMANTIC DRESS", "preference": ["midi", "tie-back", "pink", "red", "cocktail", "dress"]},
+            {"category": "bags", "role_label": "DATE NIGHT BAG", "preference": ["clutch", "shoulder", "crossbody", "bag"]},
+            {"category": "shoes", "role_label": "THE HEELS", "preference": ["heel", "slingback", "flat", "bootie"]},
+            {"category": "tops", "role_label": "SOFT LAYER", "preference": ["cardigan", "sweater", "blazer", "wrap"]},
+        ],
+        "board_name": "Date Night Outfits USA",
+        "fallback_boards": ["Cocktail Dresses", "Feminine & Flowy Fits"],
+        "seo_keywords": ["valentines day outfit ideas", "valentines date night dress", "romantic dinner outfit women", "february outfit formula"],
+    },
+    "spring_resort": {
+        "id": "spring_resort",
+        "title": "Spring Break & Resort Outfit",
+        "subtitle": "BREEZY VACATION DRESSES, TOTES & FLATS",
+        "collection_handle": "womens-dresses",
+        "active_windows": [(2, 15, 3, 31)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "dresses", "role_label": "RESORT DRESS", "preference": ["maxi", "midi", "floral", "linen", "dress"]},
+            {"category": "bags", "role_label": "VACATION TOTE", "preference": ["straw", "tote", "crossbody", "bag"]},
+            {"category": "shoes", "role_label": "RESORT FLATS", "preference": ["flat", "sandal", "slingback", "shoe"]},
+            {"category": "tops", "role_label": "BREEZY TOP", "preference": ["blouse", "cami", "tank", "top"]},
+        ],
+        "board_name": "Vacation & Resortwear 2026",
+        "fallback_boards": ["Dresses", "Coastal Chic Outfits USA"],
+        "seo_keywords": ["spring break outfit ideas", "resort wear outfit formula", "beach vacation dresses women", "spring getaway outfits"],
+    },
+    "spring_brunch": {
+        "id": "spring_brunch",
+        "title": "Spring Brunch & Easter Outfit",
+        "subtitle": "FEMININE FLORALS, MIDI DRESSES & PASTEL BAGS",
+        "collection_handle": "womens-dresses",
+        "active_windows": [(3, 10, 4, 25)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "dresses", "role_label": "BRUNCH DRESS", "preference": ["floral", "midi", "puff", "maxi", "dress"]},
+            {"category": "bags", "role_label": "SPRING BAG", "preference": ["shoulder", "crossbody", "tote", "bag"]},
+            {"category": "shoes", "role_label": "CHIC FLATS", "preference": ["flat", "slingback", "heel", "shoe"]},
+            {"category": "tops", "role_label": "LIGHT CARDIGAN", "preference": ["cardigan", "denim", "jacket", "blouse"]},
+        ],
+        "board_name": "Feminine & Flowy Fits",
+        "fallback_boards": ["Dresses", "Style Ideas"],
+        "seo_keywords": ["easter outfit ideas women", "spring brunch outfit formula", "pastel midi dress styling", "spring boutique fashion"],
+    },
+    "festival_chic": {
+        "id": "festival_chic",
+        "title": "Spring Festival & Concert Outfit",
+        "subtitle": "BOHO TOPS, FLARE DENIM & WESTERN BOOTS",
+        "collection_handle": "flare-jeans",
+        "active_windows": [(4, 1, 5, 25)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "tops", "role_label": "FESTIVAL TOP", "preference": ["boho", "western", "crochet", "graphic", "tee", "cami"]},
+            {"category": "jeans", "role_label": "FLARE DENIM", "preference": ["flare", "distressed", "kancan", "jean"]},
+            {"category": "bags", "role_label": "CROSSBODY", "preference": ["crossbody", "sling", "backpack", "bag"]},
+            {"category": "shoes", "role_label": "BOOTS", "preference": ["boot", "bootie", "flat", "shoe"]},
+        ],
+        "board_name": "Festival",
+        "fallback_boards": ["Western Boho Chic USA", "Kancan USA Jeans"],
+        "seo_keywords": ["spring festival outfit ideas", "concert outfit formula women", "boho flare jeans outfit", "western concert style"],
+    },
+    "mothers_day_brunch": {
+        "id": "mothers_day_brunch",
+        "title": "Mother's Day & Graduation Outfit",
+        "subtitle": "POLISHED MIDI DRESSES & EFFORTLESS ACCESSORIES",
+        "collection_handle": "womens-dresses",
+        "active_windows": [(4, 26, 5, 20)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "dresses", "role_label": "EVENT DRESS", "preference": ["midi", "floral", "wrap", "maxi", "dress"]},
+            {"category": "bags", "role_label": "SHOULDER BAG", "preference": ["shoulder", "tote", "crossbody", "bag"]},
+            {"category": "shoes", "role_label": "SLINGBACKS", "preference": ["slingback", "heel", "flat", "shoe"]},
+            {"category": "tops", "role_label": "POLISHED LAYER", "preference": ["cardigan", "blazer", "blouse", "top"]},
+        ],
+        "board_name": "Dressy Outfits",
+        "fallback_boards": ["Feminine & Flowy Fits", "Dresses"],
+        "seo_keywords": ["mothers day brunch outfit", "graduation guest dress outfit formula", "may event outfits women", "spring dressy boutique looks"],
+    },
+    "summer_wedding_guest": {
+        "id": "summer_wedding_guest",
+        "title": "Summer Wedding Guest Outfit",
+        "subtitle": "FLOWY COCKTAIL & MAXI DRESSES + EVENING HEELS",
+        "collection_handle": "womens-dresses",
+        "active_windows": [(5, 15, 7, 31)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "dresses", "role_label": "GUEST DRESS", "preference": ["maxi", "midi", "cocktail", "floral", "tie-back", "dress"]},
+            {"category": "bags", "role_label": "CLUTCH", "preference": ["clutch", "shoulder", "crossbody", "bag"]},
+            {"category": "shoes", "role_label": "EVENING HEELS", "preference": ["heel", "slingback", "flat"]},
+            {"category": "tops", "role_label": "LIGHT WRAP", "preference": ["wrap", "cardigan", "blouse"]},
+        ],
+        "board_name": "Cocktail Dresses",
+        "fallback_boards": ["Dresses", "Luxe Clothing"],
+        "seo_keywords": ["summer wedding guest outfit", "wedding guest midi dress formula", "summer party dress women", "outdoor wedding guest look"],
+    },
+    "summer_vacay": {
+        "id": "summer_vacay",
+        "title": "Summer Vacation & 4th of July",
+        "subtitle": "SUN-READY TOPS, DENIM SHORTS & STRAW TOTES",
+        "collection_handle": "womens-tops",
+        "active_windows": [(6, 1, 7, 25)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "tops", "role_label": "SUMMER TOP", "preference": ["tank", "cami", "sleeveless", "puff", "blouse", "top"]},
+            {"category": "bottoms", "role_label": "BOTTOM", "preference": ["skirt", "skort", "short", "wide leg", "pant"]},
+            {"category": "bags", "role_label": "BEACH TOTE", "preference": ["straw", "tote", "crossbody", "bag"]},
+            {"category": "shoes", "role_label": "SUMMER SHOES", "preference": ["flat", "sandal", "slingback", "shoe"]},
+        ],
+        "board_name": "Coastal Chic Outfits USA",
+        "fallback_boards": ["Vacation & Resortwear 2026", "Dresses"],
+        "seo_keywords": ["summer vacation outfit ideas", "4th of july outfit formula", "coastal summer style women", "warm weather boutique outfits"],
+    },
+    "back_to_school_chic": {
+        "id": "back_to_school_chic",
+        "title": "Back to School & Teacher Outfit",
+        "subtitle": "COMFORTABLE POLISHED TOPS, DENIM & CARRYALL TOTES",
+        "collection_handle": "womens-tops",
+        "active_windows": [(7, 20, 8, 31)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "tops", "role_label": "WORKDAY TOP", "preference": ["blouse", "cardigan", "puff", "shirt", "top"]},
+            {"category": "jeans", "role_label": "EVERYDAY DENIM", "preference": ["wide leg", "straight", "flare", "kancan", "jean"]},
+            {"category": "bags", "role_label": "WORK TOTE", "preference": ["tote", "backpack", "shoulder", "bag"]},
+            {"category": "shoes", "role_label": "ALL-DAY FLATS", "preference": ["flat", "slingback", "bootie", "shoe"]},
+        ],
+        "board_name": "Teacher Outfit Inspo USA",
+        "fallback_boards": ["Teacher Chic", "Back to School Style", "Weekend to Workwear"],
+        "seo_keywords": ["teacher outfit ideas", "back to school outfit formula", "august workwear outfit women", "polished casual outfits"],
+    },
+    "late_summer_transition": {
+        "id": "late_summer_transition",
+        "title": "Late Summer to Fall Outfit",
+        "subtitle": "LIGHT CARDIGANS, DENIM & TRANSITIONAL BOOTIES",
+        "collection_handle": "womens-tops",
+        "active_windows": [(8, 10, 9, 20)],
+        "is_seasonal_event": True,
+        "slots": [
+            {"category": "tops", "role_label": "LIGHT LAYER", "preference": ["cardigan", "blouse", "ribbed", "tee", "top"]},
+            {"category": "jeans", "role_label": "TRANSITIONAL DENIM", "preference": ["flare", "wide leg", "high rise", "jean"]},
+            {"category": "bags", "role_label": "EVERYDAY BAG", "preference": ["crossbody", "shoulder", "tote", "bag"]},
+            {"category": "shoes", "role_label": "TRANSITIONAL SHOES", "preference": ["bootie", "slingback", "flat", "shoe"]},
+        ],
+        "board_name": "Late Summer to Fall Transition Style",
+        "fallback_boards": ["Late Summer Basics", "Casual Outfits"],
+        "seo_keywords": ["late summer to fall outfit", "august september transition style", "early fall boutique outfits", "lightweight layering formula"],
+    },
 }
+
+
+def _date_in_window(month: int, day: int, window: Tuple[int, int, int, int]) -> bool:
+    """Return True if (month, day) falls inside inclusive (s_m, s_d, e_m, e_d), handling Dec->Jan wrap."""
+    s_m, s_d, e_m, e_d = window
+    cur = (month, day)
+    start = (s_m, s_d)
+    end = (e_m, e_d)
+    if start <= end:
+        return start <= cur <= end
+    # Wraps across year boundary (e.g., Dec 1 .. Feb 28)
+    return cur >= start or cur <= end
+
+
+def get_active_formula_keys_for_date(target_date: Optional[datetime] = None) -> List[str]:
+    """
+    Return OUTFIT_FORMULAS keys active for today's date in US seasonal calendar,
+    putting current month's upcoming events/festivals FIRST and excluding past holidays
+    (e.g. Thanksgiving after Nov 26).
+    """
+    now = target_date or datetime.now()
+    m, d = now.month, now.day
+    seasonal_keys = []
+    evergreen_keys = []
+    for key, f in OUTFIT_FORMULAS.items():
+        windows = f.get("active_windows") or [(1, 1, 12, 31)]
+        if any(_date_in_window(m, d, w) for w in windows):
+            if f.get("is_seasonal_event"):
+                seasonal_keys.append(key)
+            else:
+                evergreen_keys.append(key)
+    active = seasonal_keys + evergreen_keys
+    return active if active else ["everyday_chic", "date_night", "how_to_style_flare_jeans"]
 
 
 # ── Shopify Product Categorization & Matching ─────────────────────────────────
@@ -843,7 +1115,8 @@ def run_outfit_formula_workflow(
     history = load_history()
     recent_ids = get_recently_used_ids(history, days=5)
 
-    all_formula_keys = list(OUTFIT_FORMULAS.keys())
+    all_formula_keys = get_active_formula_keys_for_date()
+    logger.info(f"[CALENDAR] Active Outfit Formulas for this month/date: {all_formula_keys}")
     used_formulas = [p.get("formula_id") for p in history.get("posts", [])[-len(all_formula_keys):]]
 
     poster = None

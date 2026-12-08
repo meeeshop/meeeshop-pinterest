@@ -38,20 +38,33 @@ on:
         default: '1'
         type: string
       formula:
-        description: 'Outfit Formula Theme'
+        description: 'Outfit Formula Theme (auto = current month upcoming US events & seasons)'
         required: false
         default: 'auto'
         type: choice
         options:
           - auto
+          - christmas_chic
+          - holiday_glam
+          - nye_glam
+          - winter_warmth
+          - new_year_capsule
+          - valentines_date_night
+          - spring_resort
+          - spring_brunch
+          - festival_chic
+          - mothers_day_brunch
+          - summer_wedding_guest
+          - summer_vacay
+          - back_to_school_chic
+          - late_summer_transition
           - casual_fall
+          - cozy_sweater_weather
+          - fall_festival
+          - thanksgiving_chic
           - how_to_style_flare_jeans
           - everyday_chic
           - date_night
-          - cozy_sweater_weather
-          - thanksgiving_chic
-          - holiday_glam
-          - winter_warmth
 
 concurrency:
   group: pinterest-outfit-formula
