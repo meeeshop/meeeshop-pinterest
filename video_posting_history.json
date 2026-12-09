@@ -1119,11 +1119,21 @@
       "board": "Dresses",
       "product_url": "https://us.meeeshop.com/products/hyfve-boned-tie-back-dress",
       "posted_at": "2026-12-08T23:54:44.993548+00:00"
+    },
+    {
+      "product_id": "8740255531179",
+      "product_handle": "hyfve-mineral-wash-wide-leg-cargo-pants",
+      "product_title": "Hyfve Mineral Wash Wide Leg Cargo Pants",
+      "category": "bottoms",
+      "pin_id": "https://www.pinterest.com/pin/962222276666708863/",
+      "board": "Pants & Leggings",
+      "product_url": "https://us.meeeshop.com/products/hyfve-mineral-wash-wide-leg-cargo-pants",
+      "posted_at": "2026-12-09T12:28:33.594077+00:00"
     }
   ],
   "category_last_used": {
     "dresses": "2026-12-08T23:54:44.993536+00:00",
-    "bottoms": "2026-12-07T09:41:28.609014+00:00",
+    "bottoms": "2026-12-09T12:28:33.594063+00:00",
     "general": "2026-12-08T02:52:24.802537+00:00",
     "tops": "2026-12-08T11:49:15.679861+00:00",
     "skirts": "2026-12-04T21:20:58.273376+00:00"
