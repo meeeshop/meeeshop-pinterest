@@ -14856,6 +14856,52 @@
       "template": 3,
       "pin_url": "https://www.pinterest.com/pin/962222276666672581/",
       "source": "stealth_playwright"
+    },
+    {
+      "product_id": "571457208491",
+      "article_id": "571457208491",
+      "title": "Shacket Styling 101: Wearing Plaid and Wool Shirt Jackets Over Basics",
+      "board": "Trendy & Timeless Fashion",
+      "timestamp": "2026-12-09T02:55:45.867366",
+      "type": "blog",
+      "style": "hero",
+      "template": 4,
+      "pin_url": "https://www.pinterest.com/pin/962222276666699198/",
+      "blog_url": "https://us.meeeshop.com/blogs/coats-jackets-style-guide/shacket-styling-101-wearing-plaid-and-wool-shirt-jackets-over-basics",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9078999056555,
+      "title": "Emory Park Ginevra Maxi Skirt - Elegant Holiday Party Look \u2014 MeeeShop",
+      "board": "Skirts",
+      "timestamp": "2026-12-09T02:56:52.169968",
+      "type": "carousel",
+      "style": "hero",
+      "template": 5,
+      "pin_url": "https://www.pinterest.com/pin/962222276666699210/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8905531752619,
+      "title": "V-neck Collared Pullover, Leopard Top - Chic Holiday Party Must-Have \u2014 MeeeShop",
+      "board": "Shirts & Tops",
+      "timestamp": "2026-12-09T02:58:03.978161",
+      "type": "carousel",
+      "style": "clean",
+      "template": 6,
+      "pin_url": "https://www.pinterest.com/pin/962222276666699232/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9252402790571,
+      "title": "Aurelia Embossed Shoulder Bag - Festive Chic for Holiday Parties \u2014 MeeeShop",
+      "board": "Gimme Gummy Playful Nostalgia",
+      "timestamp": "2026-12-09T02:59:14.261671",
+      "type": "carousel",
+      "style": "collage",
+      "template": 0,
+      "pin_url": "https://www.pinterest.com/pin/962222276666699244/",
+      "source": "stealth_playwright"
     }
   ],
   "board_last_used": {
@@ -14875,8 +14921,8 @@
     "Flares Jeans": "2026-10-31T08:17:55.044539",
     "Short Tall dresses": "2026-10-30T17:35:59.565417",
     "Rompers, Jumpsuits &...": "2026-12-05T23:27:39.669634",
-    "Skirts": "2026-10-27T21:34:46.643893",
-    "Shirts & Tops": "2026-10-31T00:38:42.314286",
+    "Skirts": "2026-12-09T02:56:52.169968",
+    "Shirts & Tops": "2026-12-09T02:58:03.978161",
     "Blouses": "2026-11-03T22:35:23.557048",
     "Rompers_Jumpsuits &...": "2026-10-29T17:57:39.209691",
     "Handbag #handsips": "2026-11-04T01:14:06.565271",
@@ -14922,7 +14968,7 @@
     "Chic & Effortless Styles": "2026-11-02T00:31:09.485632",
     "Davi & Dani Womens...": "2026-11-04T22:55:09.002846",
     "Weekend to Workout": "2026-11-27T01:15:44.759907",
-    "Gimme Gummy Playful Nostalgia": "2026-11-01T00:05:59.648053",
+    "Gimme Gummy Playful Nostalgia": "2026-12-09T02:59:14.261671",
     "Best selling products": "2026-11-03T00:06:44.895505",
     "Off-Duty Athlete Looks": "2026-10-28T08:09:14.844181",
     "LE LIS Womens Clothi...": "2026-11-05T01:28:55.851931",
@@ -14989,8 +15035,8 @@
     "\"Fresh Finds: New...": "2026-12-08T05:51:26.988249"
   },
   "daily_count": 4,
-  "last_post_time": "2026-12-08T05:54:13.412324",
+  "last_post_time": "2026-12-09T02:59:14.261671",
   "board_rotation_cursor": 0,
-  "last_image_style": "hero",
-  "last_template_index": 3
+  "last_image_style": "collage",
+  "last_template_index": 0
 }
