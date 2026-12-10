@@ -14902,6 +14902,52 @@
       "template": 0,
       "pin_url": "https://www.pinterest.com/pin/962222276666699244/",
       "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8782620950699,
+      "title": "Retrolicious Cotton Candy Greta Dress | MeeeShop US Boutique",
+      "board": "Dress",
+      "timestamp": "2026-12-10T07:07:18.903768",
+      "type": "carousel",
+      "style": "collage",
+      "template": 1,
+      "pin_url": "https://www.pinterest.com/pin/962222276666732171/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": "571587461291",
+      "article_id": "571587461291",
+      "title": "How to Style Linen and Gauze Shirts for Breathable Warm Weather Looks",
+      "board": "Trendy & Timeless Fashion",
+      "timestamp": "2026-12-10T07:08:59.137915",
+      "type": "blog",
+      "style": "collage",
+      "template": 2,
+      "pin_url": "https://www.pinterest.com/pin/962222276666732246/",
+      "blog_url": "https://us.meeeshop.com/blogs/womens-shirts-tops-style-guide/how-to-style-linen-and-gauze-shirts-for-breathable-warm-weather-looks",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8897135640747,
+      "title": "Ymi Women's plus High Rise Curve Confidence Skinny Jeans - Holiday Party Ready",
+      "board": "Plus Size",
+      "timestamp": "2026-12-10T07:10:13.006989",
+      "type": "carousel",
+      "style": "hero",
+      "template": 3,
+      "pin_url": "https://www.pinterest.com/pin-builder/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8825881854123,
+      "title": "Mkf Collection by Mia K. - Isolde Tote Bag | MeeeShop US Boutique",
+      "board": "Bags",
+      "timestamp": "2026-12-10T07:12:56.696392",
+      "type": "carousel",
+      "style": "hero",
+      "template": 4,
+      "pin_url": "https://www.pinterest.com/pin/962222276666732354/",
+      "source": "stealth_playwright"
     }
   ],
   "board_last_used": {
@@ -14912,8 +14958,8 @@
     "Short fall dresses": "2026-11-24T22:08:34.187442",
     "Must-Have Fashion Picks": "2026-08-13T05:20:05.419233",
     "Trendy & Timeless Fashion": "2026-08-13T05:29:39.715837",
-    "Dress": "2026-10-28T00:23:01.545301",
-    "Bags": "2026-11-02T09:09:01.926214",
+    "Dress": "2026-12-10T07:07:18.903768",
+    "Bags": "2026-12-10T07:12:56.696392",
     "Jeans": "2026-10-30T08:25:20.715031",
     "Cocktail Dresses": "2026-11-26T21:11:26.853039",
     "Dressy Outfits": "2026-11-04T08:55:33.662278",
@@ -15032,11 +15078,12 @@
     "LE LIS Womens Clothing | us.meeeshop": "2026-12-03T19:05:46.019390",
     "Puff Sleeve Tops": "2026-12-03T19:08:20.320545",
     "Spicing Outfits": "2026-12-06T23:41:25.876744",
-    "\"Fresh Finds: New...": "2026-12-08T05:51:26.988249"
+    "\"Fresh Finds: New...": "2026-12-08T05:51:26.988249",
+    "Plus Size": "2026-12-10T07:10:13.006989"
   },
   "daily_count": 4,
-  "last_post_time": "2026-12-09T02:59:14.261671",
+  "last_post_time": "2026-12-10T07:12:56.696392",
   "board_rotation_cursor": 0,
-  "last_image_style": "collage",
-  "last_template_index": 0
+  "last_image_style": "hero",
+  "last_template_index": 4
 }
