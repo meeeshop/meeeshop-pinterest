@@ -1139,13 +1139,23 @@
       "board": "Skirts",
       "product_url": "https://us.meeeshop.com/products/retrolicious-ice-cream-skater-skirt",
       "posted_at": "2026-12-10T03:57:30.541635+00:00"
+    },
+    {
+      "product_id": "8740283089067",
+      "product_handle": "risen-full-size-mid-rise-crop-wide-wide-cuffed-jeans-plus-size",
+      "product_title": "Risen Full Size Mid Rise Crop Wide Wide Cuffed Jeans plus Size",
+      "category": "tops",
+      "pin_id": "https://www.pinterest.com/pin/962222276666741610/",
+      "board": "Jeans",
+      "product_url": "https://us.meeeshop.com/products/risen-full-size-mid-rise-crop-wide-wide-cuffed-jeans-plus-size",
+      "posted_at": "2026-12-10T15:11:00.094409+00:00"
     }
   ],
   "category_last_used": {
     "dresses": "2026-12-08T23:54:44.993536+00:00",
     "bottoms": "2026-12-09T12:28:33.594063+00:00",
     "general": "2026-12-08T02:52:24.802537+00:00",
-    "tops": "2026-12-08T11:49:15.679861+00:00",
+    "tops": "2026-12-10T15:11:00.094393+00:00",
     "skirts": "2026-12-10T03:57:30.541619+00:00"
   }
 }
