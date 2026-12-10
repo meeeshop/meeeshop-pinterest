@@ -1129,6 +1129,16 @@
       "board": "Pants & Leggings",
       "product_url": "https://us.meeeshop.com/products/hyfve-mineral-wash-wide-leg-cargo-pants",
       "posted_at": "2026-12-09T12:28:33.594077+00:00"
+    },
+    {
+      "product_id": "8782620688555",
+      "product_handle": "retrolicious-ice-cream-skater-skirt",
+      "product_title": "Retrolicious Ice Cream Skater Skirt",
+      "category": "skirts",
+      "pin_id": "https://www.pinterest.com/pin/962222276666729345/",
+      "board": "Skirts",
+      "product_url": "https://us.meeeshop.com/products/retrolicious-ice-cream-skater-skirt",
+      "posted_at": "2026-12-10T03:57:30.541635+00:00"
     }
   ],
   "category_last_used": {
@@ -1136,6 +1146,6 @@
     "bottoms": "2026-12-09T12:28:33.594063+00:00",
     "general": "2026-12-08T02:52:24.802537+00:00",
     "tops": "2026-12-08T11:49:15.679861+00:00",
-    "skirts": "2026-12-04T21:20:58.273376+00:00"
+    "skirts": "2026-12-10T03:57:30.541619+00:00"
   }
 }
