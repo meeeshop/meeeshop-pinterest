@@ -7079,8 +7079,48 @@
           "role": "ELEGANT LAYER"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-10T05:01:03.610280+00:00",
+      "formula_id": "nye_glam",
+      "formula_title": "New Year's Eve Outfit Formula",
+      "pin_url": "https://www.pinterest.com/pin/962222276666730020/",
+      "pin_id": "962222276666730020",
+      "board": "Dressy Outfits",
+      "title": "New Year's Eve Outfit Formula - Easy Everyday Styling Formula | MeeeShop",
+      "tagged_products_count": 4,
+      "outfit_items": [
+        {
+          "id": "8745258909867",
+          "variant_id": "46506902454443",
+          "title": "Flying Tomato Romantic Canopy Woven Midi Dress",
+          "price": "139.99",
+          "role": "NYE DRESS"
+        },
+        {
+          "id": "8786744541355",
+          "variant_id": "47121537433771",
+          "title": "Liv Convertible Compact Crossbody",
+          "price": "79.99",
+          "role": "CLUTCH BAG"
+        },
+        {
+          "id": "9073872208043",
+          "variant_id": "48110998421675",
+          "title": "Cecilia Slingback Black",
+          "price": "184.99",
+          "role": "STATEMENT HEELS"
+        },
+        {
+          "id": "8740256907435",
+          "variant_id": "46478472446123",
+          "title": "Hyfve Contrast Trim Sleeveless Ribbed Top",
+          "price": "84.99",
+          "role": "EVENING LAYER"
+        }
+      ]
     }
   ],
-  "last_run": "2026-12-09T07:30:51.720324+00:00",
-  "last_template_index": 0
+  "last_run": "2026-12-10T05:01:03.610301+00:00",
+  "last_template_index": 1
 }
