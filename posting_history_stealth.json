@@ -14948,6 +14948,52 @@
       "template": 4,
       "pin_url": "https://www.pinterest.com/pin/962222276666732354/",
       "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8970889789611,
+      "title": "Emory Park Loretta Cami Top - Effortless Holiday Chic \u2014 MeeeShop",
+      "board": "Chic & Effortless Styles",
+      "timestamp": "2026-12-11T08:42:10.977717",
+      "type": "product",
+      "style": "hero",
+      "template": 5,
+      "pin_url": "https://www.pinterest.com/pin/962222276666763903/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": "571568750763",
+      "article_id": "571568750763",
+      "title": "How to Elevate Casual Athleisure with a Structured Long Coat",
+      "board": "Trendy & Timeless Fashion",
+      "timestamp": "2026-12-11T08:43:48.288594",
+      "type": "blog",
+      "style": "clean",
+      "template": 6,
+      "pin_url": "https://www.pinterest.com/pin/962222276666763935/",
+      "blog_url": "https://us.meeeshop.com/blogs/coats-jackets-style-guide/how-to-elevate-casual-athleisure-with-a-structured-long-coat",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8782638055595,
+      "title": "Chesapeake Top with Cups on the Back - Holiday Party Must-Have \u2014 MeeeShop",
+      "board": "Best selling products",
+      "timestamp": "2026-12-11T08:52:46.253946",
+      "type": "video",
+      "style": "collage",
+      "template": 0,
+      "pin_url": "https://www.pinterest.com/pin/962222276666764111/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8905532440747,
+      "title": "Butter Soft Shorts, Black - Trendy Holiday Party Look \u2014 MeeeShop",
+      "board": "New Trendy Woman...",
+      "timestamp": "2026-12-11T08:59:09.490448",
+      "type": "video",
+      "style": "collage",
+      "template": 1,
+      "pin_url": "https://www.pinterest.com/pin/962222276666764180/",
+      "source": "stealth_playwright"
     }
   ],
   "board_last_used": {
@@ -15011,14 +15057,14 @@
     "Poetcore Aesthetics": "2026-11-01T00:07:50.969712",
     "Emory Park Clothing": "2026-11-03T02:56:56.267243",
     "new products": "2026-11-27T10:45:23.380042",
-    "Chic & Effortless Styles": "2026-11-02T00:31:09.485632",
+    "Chic & Effortless Styles": "2026-12-11T08:42:10.977717",
     "Davi & Dani Womens...": "2026-11-04T22:55:09.002846",
     "Weekend to Workout": "2026-11-27T01:15:44.759907",
     "Gimme Gummy Playful Nostalgia": "2026-12-09T02:59:14.261671",
-    "Best selling products": "2026-11-03T00:06:44.895505",
+    "Best selling products": "2026-12-11T08:52:46.253946",
     "Off-Duty Athlete Looks": "2026-10-28T08:09:14.844181",
     "LE LIS Womens Clothi...": "2026-11-05T01:28:55.851931",
-    "New Trendy Woman...": "2026-11-03T00:09:21.657391",
+    "New Trendy Woman...": "2026-12-11T08:59:09.490448",
     "Outfit Ideas": "2026-11-03T02:55:47.447190",
     "Late Summer to Fall Teacher Style": "2026-12-08T05:54:13.412324",
     "Ootd #ootd": "2026-11-03T09:16:26.592430",
@@ -15082,8 +15128,8 @@
     "Plus Size": "2026-12-10T07:10:13.006989"
   },
   "daily_count": 4,
-  "last_post_time": "2026-12-10T07:12:56.696392",
+  "last_post_time": "2026-12-11T08:59:09.490448",
   "board_rotation_cursor": 0,
-  "last_image_style": "hero",
-  "last_template_index": 4
+  "last_image_style": "collage",
+  "last_template_index": 1
 }
