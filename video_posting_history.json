@@ -1149,10 +1149,20 @@
       "board": "Jeans",
       "product_url": "https://us.meeeshop.com/products/risen-full-size-mid-rise-crop-wide-wide-cuffed-jeans-plus-size",
       "posted_at": "2026-12-10T15:11:00.094409+00:00"
+    },
+    {
+      "product_id": "8745260122283",
+      "product_handle": "flying-tomato-pure-sunshine-black-woven-maxi-dress",
+      "product_title": "Flying Tomato Pure Sunshine Black Woven Maxi Dress",
+      "category": "dresses",
+      "pin_id": "https://www.pinterest.com/pin/962222276666762210/",
+      "board": "Dresses",
+      "product_url": "https://us.meeeshop.com/products/flying-tomato-pure-sunshine-black-woven-maxi-dress",
+      "posted_at": "2026-12-11T06:27:42.905075+00:00"
     }
   ],
   "category_last_used": {
-    "dresses": "2026-12-08T23:54:44.993536+00:00",
+    "dresses": "2026-12-11T06:27:42.905058+00:00",
     "bottoms": "2026-12-09T12:28:33.594063+00:00",
     "general": "2026-12-08T02:52:24.802537+00:00",
     "tops": "2026-12-10T15:11:00.094393+00:00",
