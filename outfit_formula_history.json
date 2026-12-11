@@ -7199,8 +7199,48 @@
           "role": "THE SHOES"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-11T11:57:54.483611+00:00",
+      "formula_id": "date_night",
+      "formula_title": "Date Night Outfit Formula",
+      "pin_url": "https://www.pinterest.com/pin/962222276666766742/",
+      "pin_id": "962222276666766742",
+      "board": "Cocktail Dresses",
+      "title": "Date Night Outfit Formula | Chic Midi Dress & Accessories | MeeeShop",
+      "tagged_products_count": 4,
+      "outfit_items": [
+        {
+          "id": "8740253597867",
+          "variant_id": "46478457372843",
+          "title": "Hyfve Boned Tie-back Dress",
+          "price": "114.99",
+          "role": "THE DRESS"
+        },
+        {
+          "id": "8786744246443",
+          "variant_id": "47121536680107",
+          "title": "Straw Foldover Convertible Clutch",
+          "price": "74.99",
+          "role": "THE BAG"
+        },
+        {
+          "id": "9073872044203",
+          "variant_id": "48110997209259",
+          "title": "Alice Boots Brown",
+          "price": "259.99",
+          "role": "THE SHOES"
+        },
+        {
+          "id": "8782689861803",
+          "variant_id": "47103631753387",
+          "title": "Buki Power Vee 'sweater' Sweatshirt - Wine",
+          "price": "164.99",
+          "role": "THE LAYER"
+        }
+      ]
     }
   ],
-  "last_run": "2026-12-11T07:03:46.050283+00:00",
-  "last_template_index": 3
+  "last_run": "2026-12-11T11:57:54.483630+00:00",
+  "last_template_index": 5
 }
