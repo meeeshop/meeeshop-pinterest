@@ -1159,11 +1159,21 @@
       "board": "Dresses",
       "product_url": "https://us.meeeshop.com/products/flying-tomato-pure-sunshine-black-woven-maxi-dress",
       "posted_at": "2026-12-11T06:27:42.905075+00:00"
+    },
+    {
+      "product_id": "8740284530859",
+      "product_handle": "judy-blue-full-size-wide-leg-capris-jeans-plus-size",
+      "product_title": "Judy Blue Full Size Wide Leg Capris Jeans plus Size",
+      "category": "bottoms",
+      "pin_id": "https://www.pinterest.com/pin/962222276666773522/",
+      "board": "Jeans",
+      "product_url": "https://us.meeeshop.com/products/judy-blue-full-size-wide-leg-capris-jeans-plus-size",
+      "posted_at": "2026-12-11T16:13:05.076466+00:00"
     }
   ],
   "category_last_used": {
     "dresses": "2026-12-11T06:27:42.905058+00:00",
-    "bottoms": "2026-12-09T12:28:33.594063+00:00",
+    "bottoms": "2026-12-11T16:13:05.076422+00:00",
     "general": "2026-12-08T02:52:24.802537+00:00",
     "tops": "2026-12-10T15:11:00.094393+00:00",
     "skirts": "2026-12-10T03:57:30.541619+00:00"
