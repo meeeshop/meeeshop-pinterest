@@ -14994,6 +14994,52 @@
       "template": 1,
       "pin_url": "https://www.pinterest.com/pin/962222276666764180/",
       "source": "stealth_playwright"
+    },
+    {
+      "product_id": "571542765739",
+      "article_id": "571542765739",
+      "title": "Cargo and Utility Skirt Outfits: Feminine Pairings with Simple Tops",
+      "board": "Trendy & Timeless Fashion",
+      "timestamp": "2026-12-12T08:58:52.255042",
+      "type": "blog",
+      "style": "collage",
+      "template": 2,
+      "pin_url": "https://www.pinterest.com/pin/962222276666795386/",
+      "blog_url": "https://us.meeeshop.com/blogs/womens-skirts-style-guide/cargo-and-utility-skirt-outfits-feminine-pairings-with-simple-tops",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9095802257579,
+      "title": "Emory Park Helena Top - Festive Holiday Party Outfit Idea \u2014 MeeeShop",
+      "board": "Outfit Ideas",
+      "timestamp": "2026-12-12T08:59:57.473422",
+      "type": "carousel",
+      "style": "hero",
+      "template": 3,
+      "pin_url": "https://www.pinterest.com/pin/962222276666795397/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 8928275300523,
+      "title": "Howdy Boot Coziest Lounge Slippers | MeeeShop US Boutique",
+      "board": "Relaxed Yet Trendy...",
+      "timestamp": "2026-12-12T09:01:08.503991",
+      "type": "carousel",
+      "style": "hero",
+      "template": 4,
+      "pin_url": "https://www.pinterest.com/pin/962222276666795413/",
+      "source": "stealth_playwright"
+    },
+    {
+      "product_id": 9034386210987,
+      "title": "Flying Tomato Midnight Mesa Style Faux Suede Pants - Holiday Party Ready! \u2014 MeeeShop",
+      "board": "Meshohn Luxe Styles",
+      "timestamp": "2026-12-12T09:03:53.719085",
+      "type": "video",
+      "style": "hero",
+      "template": 5,
+      "pin_url": "https://www.pinterest.com/pin/962222276666795456/",
+      "source": "stealth_playwright"
     }
   ],
   "board_last_used": {
@@ -15065,7 +15111,7 @@
     "Off-Duty Athlete Looks": "2026-10-28T08:09:14.844181",
     "LE LIS Womens Clothi...": "2026-11-05T01:28:55.851931",
     "New Trendy Woman...": "2026-12-11T08:59:09.490448",
-    "Outfit Ideas": "2026-11-03T02:55:47.447190",
+    "Outfit Ideas": "2026-12-12T08:59:57.473422",
     "Late Summer to Fall Teacher Style": "2026-12-08T05:54:13.412324",
     "Ootd #ootd": "2026-11-03T09:16:26.592430",
     "Style Ideas": "2026-11-03T09:17:35.115362",
@@ -15095,14 +15141,14 @@
     "Womens Cardigans": "2026-12-06T23:39:08.946710",
     "comfy fall outfits": "2026-10-16T15:55:36.192546",
     "Ankle Strap Flats": "2026-09-01T07:39:15.343019",
-    "Relaxed Yet Trendy...": "2026-10-12T20:43:44.442679",
+    "Relaxed Yet Trendy...": "2026-12-12T09:01:08.503991",
     "Chic & Cozy: Annie...": "2026-10-17T14:50:18.455747",
     "Fall outfits": "2026-10-18T15:12:47.810357",
     "Winter Outfits": "2026-10-12T20:44:50.011640",
     "Women's shacket": "2026-10-02T17:13:32.401685",
     "Fall Outfits 2026": "2026-10-27T07:38:33.890446",
     "Womens shacket": "2026-10-03T23:42:07.347470",
-    "Meshohn Luxe Styles": "2026-10-21T20:56:37.282449",
+    "Meshohn Luxe Styles": "2026-12-12T09:03:53.719085",
     "Look casual...": "2026-10-17T19:49:37.987515",
     "Simple Outfits": "2026-11-25T04:03:00.413860",
     "Wardrobe Oozes": "2026-11-23T23:42:17.453436",
@@ -15128,8 +15174,8 @@
     "Plus Size": "2026-12-10T07:10:13.006989"
   },
   "daily_count": 4,
-  "last_post_time": "2026-12-11T08:59:09.490448",
+  "last_post_time": "2026-12-12T09:03:53.719085",
   "board_rotation_cursor": 0,
-  "last_image_style": "collage",
-  "last_template_index": 1
+  "last_image_style": "hero",
+  "last_template_index": 5
 }
