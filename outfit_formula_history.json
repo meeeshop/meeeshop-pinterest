@@ -7239,8 +7239,48 @@
           "role": "THE LAYER"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-12T07:01:52.868375+00:00",
+      "formula_id": "holiday_glam",
+      "formula_title": "Holiday Party Outfit Formula",
+      "pin_url": "https://www.pinterest.com/pin/962222276666793342/",
+      "pin_id": "962222276666793342",
+      "board": "Cocktail Dresses",
+      "title": "Holiday Party Outfit Formula - Easy Everyday Styling Formula | MeeeShop",
+      "tagged_products_count": 4,
+      "outfit_items": [
+        {
+          "id": "8745254322347",
+          "variant_id": "46506740187307",
+          "title": "Flying Tomato Mono Form Sweater Knit Midi Dress",
+          "price": "99.99",
+          "role": "THE STATEMENT DRESS"
+        },
+        {
+          "id": "8786744311979",
+          "variant_id": "47121536778411",
+          "title": "Macrame Tassel Clutch",
+          "price": "54.99",
+          "role": "EVENING BAG"
+        },
+        {
+          "id": "9073872076971",
+          "variant_id": "48110997405867",
+          "title": "Alma Booties Black",
+          "price": "169.99",
+          "role": "THE HEELS / BOOTS"
+        },
+        {
+          "id": "8740258611371",
+          "variant_id": "46478481719467",
+          "title": "Hyfve Rolled Sleeve Button-up Top",
+          "price": "54.99",
+          "role": "ELEGANT LAYER"
+        }
+      ]
     }
   ],
-  "last_run": "2026-12-11T11:57:54.483630+00:00",
-  "last_template_index": 5
+  "last_run": "2026-12-12T07:01:52.868414+00:00",
+  "last_template_index": 6
 }
